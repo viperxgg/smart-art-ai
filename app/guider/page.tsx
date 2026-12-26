@@ -1,5 +1,6 @@
 import {PilotHome} from "./_components/buying-pilot/PilotHome";
-import {pilotExperience,publicRelease} from "@/lib/buying-pilot/private-gates";
+import {pilotExperience,publicRelease,newGuidesEnabled} from "@/lib/buying-pilot/private-gates";
+import {newGuideLinks} from "@/lib/buying-pilot/new-guides";
 import { jojobaGuide } from "@/lib/jojoba-decision";
 import { dryShampooValueGuide } from "@/lib/dry-shampoo-decision";
 import { straightenerValueGuide, airwrapValueGuide } from "@/lib/hair-tool-value-guides";
@@ -119,7 +120,7 @@ const seasonalGuides = [
 ];
 
 export default function GuidesIndexPage() {
-  if(pilotExperience())return <PilotHome publicMode={publicRelease()} guides={[...guides,...seasonalGuides]}/>;
+  if(pilotExperience())return <PilotHome publicMode={publicRelease()} guides={[...(newGuidesEnabled()?newGuideLinks:[]),...guides,...seasonalGuides]}/>;
   return (
     <main
       id="content"

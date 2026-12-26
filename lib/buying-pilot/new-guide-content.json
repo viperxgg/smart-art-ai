@@ -1,0 +1,449 @@
+[
+  {
+    "path": "/guider/mesh-wifi-hemma",
+    "slug": "mesh-wifi-hemma",
+    "title": "Behöver du mesh-wifi hemma? Testa detta före köp",
+    "meta": "Dåligt wifi i ett rum? Avgör om en bättre routerplacering, kabel, accesspunkt eller ett mesh-system faktiskt löser ditt problem.",
+    "h1": "Behöver du mesh-wifi hemma – eller räcker routern du redan har?",
+    "lead": "Köp inte mesh förrän du vet var problemet uppstår. Om anslutningen fungerar nära routern men blir dålig i flera andra rum kan ett system med flera noder vara värt att undersöka.",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Du sitter i soffan och strömningen går perfekt. Flyttar du datorn till sovrummet börjar videosamtalet hacka. Är det routern som är för svag, eller är det signalen som inte kommer fram? Svaret spelar roll: ett mesh-system kan hjälpa när problemet är täckning i hemmet, men det gör inte automatiskt internetanslutningen från operatören snabbare."
+      },
+      {
+        "kind": "p",
+        "text": "Om det går långsamt även med nätverkskabel direkt till routern är det en ledtråd om en annan flaskhals. Testa även en annan kabel eller dator och kontrollera operatörens anslutning innan du köper fler wifi-noder. Om ett enda rum behöver bättre täckning kan en accesspunkt ansluten med kabel vara tillräcklig."
+      },
+      {
+        "kind": "h2",
+        "text": "Gör ditt eget test före köp"
+      },
+      {
+        "kind": "ol",
+        "items": [
+          "Använd samma dator eller telefon och samma testtjänst nära routern och i rummet där problemet märks. Stäng tillfälligt av mobildata om du testar med telefon. Upprepa vid olika tillfällen; skriv ned resultaten och om samtal eller video faktiskt fungerar.",
+          "Om möjligt, kontrollera även med kabel från en kompatibel dator till routern. Då får du en ledtråd om problemet ligger i wifi eller internetanslutningen. Prova vid behov en annan kabel eller dator och kontrollera med operatören om även kabeltestet är dåligt. Mät gärna när ingen annan laddar ned stora filer.",
+          "Prova att flytta routern till en öppnare plats så högt och centralt som ditt hem och kabeldragning tillåter. Testa igen. Blir täckningen bra behövs inget köp.",
+          "Avgör om nätverkskabel kan dras till det rum där du behöver täckning. Trådlösa mesh-noder måste själva ha en fungerande förbindelse. Placera inte en trådlös satellit längst in i den redan dåliga zonen utan att först testa förbindelsen."
+        ]
+      },
+      {
+        "kind": "h2",
+        "text": "Välj efter ditt resultat"
+      },
+      {
+        "kind": "table",
+        "headers": [
+          "Ditt resultat",
+          "Vårt råd",
+          "Kontroll före köp"
+        ],
+        "rows": [
+          [
+            "Dåligt även med kabel till routern",
+            "Köp inte mesh för att lösa det ännu",
+            "Utred operatör, router och utrustning först."
+          ],
+          [
+            "Bra nära routern, ett problemrum, möjlig nätverkskabel",
+            "En kabelansluten accesspunkt kan räcka",
+            "Kontrollera kabel, ström, befintlig router och accesspunktsläge."
+          ],
+          [
+            "Bra nära routern, flera problemrum, kabel mellan noder möjlig",
+            "Mesh med Ethernet mellan noder är ett rimligt alternativ",
+            "Rita upp var huvudnod och satelliter får bra placering; kontrollera portar och installationsläge."
+          ],
+          [
+            "Bra nära routern, flera problemrum utan kabel",
+            "Trådlöst mesh kan vara ett alternativ",
+            "Varje satellit måste kunna kommunicera med nätet. Ingen garanterad täckning genom tjocka väggar."
+          ],
+          [
+            "Osäker på var flaskhalsen finns",
+            "Vänta",
+            "Gör testerna ovan innan du väljer modell."
+          ]
+        ]
+      },
+      {
+        "kind": "h2",
+        "text": "Ett konkret alternativ att kontrollera"
+      },
+      {
+        "kind": "p",
+        "text": "TP-Link Deco X50 är ett exempel på ett dual-band Wi-Fi 6-system, inte ett automatiskt bästa köp. Tillverkaren anger stöd för routerläge, accesspunktsläge och kabelanslutning mellan noder. Det kan därför passa i två olika upplägg: om du vill ersätta din router med en kompatibel Deco-installation, eller om du vill behålla nuvarande router och använda Deco för trådlös täckning. I accesspunktsläge kopplas huvudnoden med nätverkskabel till befintlig router; vissa routerfunktioner i Deco-appen kan då saknas. Om du behåller en router som sköter nätverket är accesspunktsläge ett sätt att undvika två routrar efter varandra (dubbel NAT); kontrollera den faktiska installationen. Läs operatörens och tillverkarens instruktioner, särskilt om du har IPTV, särskilda inloggningskrav eller annan operatörsutrustning."
+      },
+      {
+        "kind": "p",
+        "text": "En svensk återförsäljare beskriver det vanliga X50-systemet i 3-pack, artikelnummer 64949. Det är inte samma produkt som X50-PoE, X50-Outdoor eller en annan Deco-modell. Kontrollera hårdvaruversion på paketet och att den matchar rätt produktblad; antal noder bör styras av planlösningen, inte av paketnamnet. Wi-Fi 6 och en nominell AX3000-klass betecknar tekniska möjligheter, inte uppmätt hastighet i ditt hem. Om du behöver högre än gigabithastighet mellan trådbundna enheter, verifiera portarnas kapacitet innan köp. Vi har inte själva mätt täckningen i ditt hem eller testat den här enheten."
+      },
+      {
+        "kind": "p",
+        "text": "**Mitt köpbeslut:** Jag behöver förbättra wifi i [rum]. Kabeltest [fungerar/inte säkert/fungerar inte]. Jag kan [dra kabel/inte dra kabel/vet ej]. Min befintliga router [behåll/ersätt/vet ej]. Nästa handling: [flytta routern/testa kabel/kontrollera accesspunkt/kontrollera mesh]. Spara detta som ett underlag att dela med den som ansvarar för nätverket hemma."
+      },
+      {
+        "kind": "h2",
+        "text": "Vanliga frågor"
+      },
+      {
+        "kind": "p",
+        "text": "**Måste jag byta internetabonnemang?** Inte enbart för att förbättra lokal wifi-täckning. Börja med den anslutning du har. **Ska jag alltid köpa tre noder?** Nej. Planlösning, material, kabel och fungerande placering är mer avgörande än ett visst antal; testa från start. **Blir allt snabbare med mesh?** Nej. Både internetanslutningen, enheternas stöd och förbindelsen mellan noder kan begränsa resultatet."
+      },
+      {
+        "kind": "h2",
+        "text": "Källor och transparens"
+      },
+      {
+        "kind": "ul",
+        "items": [
+          "[TP-Link Deco X50, nordiskt produktblad](https://www.tp-link.com/nordic/home-networking/deco/deco-x50/), läst 26 dec 2026; publiceringsdatum ej angivet. Router/AP, dual-band och kabel-backhaul; versionsspecifikation varierar.",
+          "[TP-Link, Ethernet-backhaul](https://www.tp-link.com/nordic/support/faq/1794/), läst 26 dec 2026 (publiceringsdatum ej verifierat). Nätverkstopologi och förbindelse mellan noder.",
+          "[TP-Link, accesspunktsläge](https://www.tp-link.com/uk/support/faq/1842/), läst 26 dec 2026; huvudnod ansluts med Ethernet, funktioner varierar per läge.",
+          "[TP-Link, router- eller accesspunktsläge](https://www.tp-link.com/nordic/support/faq/2399/), kontrollerad 26 dec 2026; skillnader i funktion och nätverkstopologi.",
+          "[Kjell, X50 3-pack artikel 64949](https://www.kjell.com/se/produkter/natverk/mesh/tp-link-deco-x50-ax3000-tradlost-wifi-6-mesh-system-3-pack-p64949), kontrollerad 26 dec 2026 endast produktidentitet; ingen aktuell lager- eller prisuppgift."
+        ]
+      },
+      {
+        "kind": "p",
+        "text": "Vi utgår från dokumenterade egenskaper och konkreta behov. Vi har inte genomfört egna laboratorietester. Inga annonslänkar eller prisuppgifter i detta utkast; om annonslänkar senare godkänns ska de tydligt märkas och får inte påverka bedömningen."
+      }
+    ],
+    "decisions": [
+      [
+        "Dåligt även med kabel till routern",
+        "Köp inte mesh för att lösa det ännu",
+        "Utred operatör, router och utrustning först."
+      ],
+      [
+        "Bra nära routern, ett problemrum, möjlig nätverkskabel",
+        "En kabelansluten accesspunkt kan räcka",
+        "Kontrollera kabel, ström, befintlig router och accesspunktsläge."
+      ],
+      [
+        "Bra nära routern, flera problemrum, kabel mellan noder möjlig",
+        "Mesh med Ethernet mellan noder är ett rimligt alternativ",
+        "Rita upp var huvudnod och satelliter får bra placering; kontrollera portar och installationsläge."
+      ],
+      [
+        "Bra nära routern, flera problemrum utan kabel",
+        "Trådlöst mesh kan vara ett alternativ",
+        "Varje satellit måste kunna kommunicera med nätet. Ingen garanterad täckning genom tjocka väggar."
+      ],
+      [
+        "Osäker på var flaskhalsen finns",
+        "Vänta",
+        "Gör testerna ovan innan du väljer modell."
+      ]
+    ]
+  },
+  {
+    "path": "/guider/ps5-ssd-kompatibilitet",
+    "slug": "ps5-ssd-kompatibilitet",
+    "title": "Vilken SSD passar PS5? Kontrollera M.2 och kylfläns",
+    "meta": "Kontrollera PS5:s krav på M.2 NVMe, kylfläns och storlek före köp. Se även när du kan använda en USB-disk du redan äger.",
+    "h1": "Vilken SSD passar din PS5 – och behöver du köpa en alls?",
+    "lead": "Vill du installera och spela PS5-spel direkt från extra lagring? Då behöver du en kompatibel intern M.2 NVMe SSD med fungerande värmeavledning i konsolens expansionsplats. Vill du bara lägga undan PS5-spel, kan utökat USB-lagringsutrymme räcka; de måste flyttas tillbaka till spelbar lagring innan de startas. PS4-spel kan däremot spelas direkt från kompatibelt utökat USB-lagringsutrymme enligt PlayStation.",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Du vill installera nästa spel, men konsolen säger att lagringen är full. Det är lätt att välja en SSD som ser snabb ut i butik. Men en extern USB-SSD, en intern M.2 SATA-disk och en M.2 NVMe-disk är inte utbytbara för det du vill göra. Välj efter var spelet ska köras, inte efter största siffran på kartongen."
+      },
+      {
+        "kind": "p",
+        "text": "En sådan USB-enhet behöver 250 GB–8 TB, SuperSpeed USB på minst 5 Gbit/s och en kompatibel port på konsolen; USB-hubb stöds inte för utökat lagringsutrymme. Kontrollera konsolmodellens portar i den officiella guiden."
+      },
+      {
+        "kind": "h2",
+        "text": "Kontrollera sex uppgifter innan du betalar"
+      },
+      {
+        "kind": "p",
+        "text": "PlayStation anger följande för M.2-expansionen:"
+      },
+      {
+        "kind": "ul",
+        "items": [
+          "M.2 NVMe, Key M, PCIe Gen4 x4. M.2 SATA fungerar inte för detta ändamål.",
+          "Lagringskapacitet 250 GB till 8 TB.",
+          "Kretskortslängder/formfaktorer: 2230, 2242, 2260, 2280 och 22110.",
+          "Maxbredd med kylning 25 mm och total tjocklek högst 11,25 mm; högst 8,0 mm ovan och 2,45 mm under kretskortet. Tillverkaren måste även bekräfta att den färdiga konstruktionen passar expansionsfacket.",
+          "Rekommenderad sekventiell läshastighet minst 5 500 MB/s. Observera att detta är en rekommendation; en högre annonserad hastighet garanterar inte snabbare spel.",
+          "Effektiv värmeavledning krävs. Kontrollera om kylflänsen ingår i just din variant; uppdatera konsolens systemprogramvara och följ installationsanvisningen för rätt konsolmodell."
+        ]
+      },
+      {
+        "kind": "h2",
+        "text": "Ett exempel, inte en topplista"
+      },
+      {
+        "kind": "p",
+        "text": "Samsung 990 PRO 4 TB med kylfläns, svensk modellkod MZ-V9P4T0GW, är beskriven som PCIe Gen4 x4 NVMe, 2280, med tillverkarens maximala läshastighet 7 450 MB/s och yttermått upp till 80,15 × 25 × 8,88 mm inklusive kylfläns. Samsung anger PS5-kompatibilitet för modellen. Den skiljer sig från nakna 990 PRO-modeller och andra kapaciteter. Varken total tjocklek ensam eller modellnamnet räcker för andra diskar: kontrollera alltid kylningens mått, uppdelningen ovan/under kretskort och aktuell tillverkarbekräftelse."
+      },
+      {
+        "kind": "p",
+        "text": "**Vår bedömning:** Den dokumenterade svenska 4 TB-modellen är en kandidat om du verkligen behöver stor intern lagring. Vi har inte monterat den i en PS5 själva. Inget löfte om tillgänglighet, pris eller faktisk spelprestanda. PlayStation förklarar dessutom att alla tredjepartsdiskar som ser ut att uppfylla kraven inte kan garanteras fungera."
+      },
+      {
+        "kind": "h2",
+        "text": "Vilket köp passar ditt behov?"
+      },
+      {
+        "kind": "table",
+        "headers": [
+          "Behov",
+          "Beslut",
+          "Nästa steg"
+        ],
+        "rows": [
+          [
+            "Spela PS5-spel från extra intern lagring",
+            "M.2 NVMe kan passa",
+            "Bekräfta exakt MPN, kylfläns, mått och PS5-stöd."
+          ],
+          [
+            "Lagra PS5-spel men kan flytta dem innan spel",
+            "Köp inte intern SSD ännu",
+            "Kontrollera om din befintliga USB-disk uppfyller kraven för utökat lagringsutrymme."
+          ],
+          [
+            "Lagra och spela PS4-spel",
+            "Befintlig kompatibel USB-lagring kan räcka",
+            "Kontrollera kapacitet och USB-specifikationer i PlayStations guide."
+          ],
+          [
+            "SSD är M.2 SATA",
+            "Köp inte för PS5:s expansionsfack",
+            "Välj bara rätt NVMe-gränssnitt när behovet finns."
+          ],
+          [
+            "Kylning eller modellversion okänd",
+            "Vänta",
+            "Be om exakt modellkod och monteringsmått, inte bara produktnamn."
+          ],
+          [
+            "Bara ett spel får inte plats",
+            "Prova gratisalternativ först",
+            "Kontrollera vilka färdigspelade spel eller tillägg som kan tas bort."
+          ]
+        ]
+      },
+      {
+        "kind": "h2",
+        "text": "Så väljer du kapacitet"
+      },
+      {
+        "kind": "p",
+        "text": "Öppna lagringsmenyn och skriv upp hur mycket plats de spel du vill ha installerade faktiskt använder, samt ungefärligt extra utrymme för nästa spel. Jämför behovet med den lagring du har kvar. Köp inte 4 TB bara för att exemplet ovan har den storleken. Efter formatering är den användbara volymen lägre än den nominella kapaciteten enligt Samsung. Ditt val av storlek ska baseras på dina spel och vanor, inte en generell uppskattning av antal spel per TB."
+      },
+      {
+        "kind": "p",
+        "text": "Om du förvarar en USB-disk med annan viktig data, läs den officiella guiden före formatering. Formatering raderar innehållet. Vid första installationen formateras även M.2-enheten och tidigare innehåll kan inte återställas. Börja inte montera något innan du har identifierat konsolens modellgrupp och valt rätt instruktioner."
+      },
+      {
+        "kind": "p",
+        "text": "**Mitt köpbeslut:** Jag vill [spela PS5 direkt / arkivera PS5 / spela PS4]. Jag behöver ungefär [egen uppskattning] extra GB. Modellkod [etikett]. Kylfläns [ja/nej/oklart]. Beslut [behåll nuvarande / kompatibel kandidat / väntar på verifiering]."
+      },
+      {
+        "kind": "h2",
+        "text": "Källor och transparens"
+      },
+      {
+        "kind": "ul",
+        "items": [
+          "[PlayStation, M.2 SSD-krav och installation](https://www.playstation.com/sv-se/support/hardware/ps5-install-m2-ssd/), läst 26 dec 2026; uppdateringsdatum ej angivet, officiell kravtabell.",
+          "[PlayStation, utökat USB-lagringsutrymme](https://www.playstation.com/sv-se/support/hardware/ps5-extended-storage/), läst 26 dec 2026; datum ej angivet.",
+          "[PlayStation, hantera lagringsutrymme](https://www.playstation.com/sv-se/support/hardware/ps5-manage-storage-space/), läst 26 dec 2026; datum ej angivet.",
+          "[Samsung Sverige, MZ-V9P4T0GW](https://www.samsung.com/se/memory-storage/nvme-ssd/nvme-pcie-gen-4-4tb-mz-v9p4t0gw/), läst 26 dec 2026; modellblad, mått och prestanda från tillverkaren."
+        ]
+      },
+      {
+        "kind": "p",
+        "text": "Vi har jämfört tillverkarens specifikationer och officiella konsolkrav, inte utfört eget prestandatest. Inga annonslänkar eller prisuppgifter i detta utkast. Eventuella framtida godkända annonslänkar ska märkas tydligt och inte påverka bedömningen."
+      }
+    ],
+    "decisions": [
+      [
+        "Spela PS5-spel från extra intern lagring",
+        "M.2 NVMe kan passa",
+        "Bekräfta exakt MPN, kylfläns, mått och PS5-stöd."
+      ],
+      [
+        "Lagra PS5-spel men kan flytta dem innan spel",
+        "Köp inte intern SSD ännu",
+        "Kontrollera om din befintliga USB-disk uppfyller kraven för utökat lagringsutrymme."
+      ],
+      [
+        "Lagra och spela PS4-spel",
+        "Befintlig kompatibel USB-lagring kan räcka",
+        "Kontrollera kapacitet och USB-specifikationer i PlayStations guide."
+      ],
+      [
+        "SSD är M.2 SATA",
+        "Köp inte för PS5:s expansionsfack",
+        "Välj bara rätt NVMe-gränssnitt när behovet finns."
+      ],
+      [
+        "Kylning eller modellversion okänd",
+        "Vänta",
+        "Be om exakt modellkod och monteringsmått, inte bara produktnamn."
+      ],
+      [
+        "Bara ett spel får inte plats",
+        "Prova gratisalternativ först",
+        "Kontrollera vilka färdigspelade spel eller tillägg som kan tas bort."
+      ]
+    ]
+  },
+  {
+    "path": "/guider/bluetooth-horlurar-till-tv",
+    "slug": "bluetooth-horlurar-till-tv",
+    "title": "Bluetooth-hörlurar till TV – behöver du en sändare?",
+    "meta": "Kontrollera om TV:n redan kan ansluta hörlurar, välj rätt AUX- eller optisk utgång och undvik fel Bluetooth-adapter.",
+    "h1": "Kan dina Bluetooth-hörlurar fungera med TV:n du redan har?",
+    "lead": "Du behöver oftast ingen extra produkt om TV:n har stöd för Bluetooth-ljudutgång till hörlurar som du redan äger och parkopplingen fungerar. Om TV:n saknar sådant stöd, kan en extern Bluetooth-ljudsändare fungera via en kompatibel analog eller optisk ljudutgång.",
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Du vill se en film när resten av familjen sover. Dina trådlösa hörlurar fungerar med mobilen, men du hittar inte dem i TV-menyn. Innan du köper en ny sändare eller nya hörlurar: ta reda på om TV:n redan kan skicka ljud via Bluetooth. Om den inte kan det är nästa fråga vilken ljudutgång den har."
+      },
+      {
+        "kind": "p",
+        "text": "En Bluetooth-mottagare gör motsatt sak, och det räcker inte att en adapter har USB-kontakt: USB kan vara enbart strömförsörjning. För läppsynk och samtidig ljuduppspelning i TV-högtalarna måste du kontrollera den faktiska kombinationen av TV, sändare och hörlurar."
+      },
+      {
+        "kind": "h2",
+        "text": "Hitta rätt anslutning"
+      },
+      {
+        "kind": "ol",
+        "items": [
+          "Läs TV:ns exakta modellkod på etiketten eller i inställningarna. Sök sedan modellspecifik manual efter Bluetooth-ljudutgång, inte bara ordet Bluetooth. Hos många Samsung-TV-apparater finns det under Inställningar → Ljud → Ljudutgång; menyer kan variera.",
+          "Sätt hörlurarna i parkopplingsläge. Om de går att välja via TV:n och ljudet faktiskt fungerar, är beslutet att behålla det du har. Stäng av en konkurrerande telefonanslutning tillfälligt om parkopplingen inte lyckas.",
+          "Om TV:n inte kan skicka Bluetooth-ljud: kontrollera om den har 3,5 mm hörlurs-/linjeutgång, RCA-ljudutgång eller optisk digital ljudutgång (ofta märkt DIGITAL AUDIO OUT eller OPTICAL OUT). En ljudingång kan inte användas som ljudutgång.",
+          "Har du bara HDMI ARC/eARC, välj inte en vanlig AUX- eller optisk Bluetooth-sändare som om den passade direkt. Du behöver först dokumenterad kompatibilitet med en eventuell ARC-lösning. Om den inte är verifierad: vänta hellre."
+        ]
+      },
+      {
+        "kind": "h2",
+        "text": "Vilken väg passar dig?"
+      },
+      {
+        "kind": "table",
+        "headers": [
+          "TV:ns bekräftade ljudutgång",
+          "Beslut",
+          "Kontroll före köp"
+        ],
+        "rows": [
+          [
+            "Bluetooth-ljud till hörlurar fungerar",
+            "Köp inget",
+            "Testa filmens dialog och volym."
+          ],
+          [
+            "3,5 mm AUX/hörlursutgång",
+            "Analog TX-sändare kan passa",
+            "Kontrollera att porten faktiskt skickar ut ljud."
+          ],
+          [
+            "RCA-ljudutgång (OUT)",
+            "Analog TX-sändare kan passa",
+            "Använd lämplig RCA-till-3,5 mm-adapter och kontrollera att kontakten faktiskt är en analog ljudutgång."
+          ],
+          [
+            "Optisk digital ljudutgång",
+            "TX-sändare med optisk ingång kan passa",
+            "Kontrollera TV:ns ljudformat mot sändarens manual; om format/stöd okänt, vänta."
+          ],
+          [
+            "Endast ARC/eARC eller okänd port",
+            "Köp inte den här sändaren ännu",
+            "Bekräfta alternativ lösning och ljudformat för exakt modell."
+          ],
+          [
+            "Två tittare eller samtidig TV-högtalare behövs",
+            "Vänta tills funktionen är bekräftad",
+            "TV-inställningar och sändarens parkopplingsstöd måste bära behovet."
+          ]
+        ]
+      },
+      {
+        "kind": "h2",
+        "text": "Två produktvarianter som visar varför kontakten är viktig"
+      },
+      {
+        "kind": "p",
+        "text": "**Nikabe D4**, svensk återförsäljarartikel 23863, har i sin manual exempel på sändarläge TX via optisk eller analog kabel, liksom mottagarläge RX. Manualen anger att låg fördröjning kräver kompatibla aptX Low Latency-mottagare/hörlurar. Det är inte en garanti för perfekt läppsynk med dina nuvarande hörlurar. För två hörlurar anger manualen att båda använder vanlig Bluetooth-ljudöverföring om bara den ena stöder aptX. Kontrollera båda hörlurarnas stöd för aptX Low Latency innan du räknar med låg fördröjning. Volymen styrs på anslutna ljudenheter enligt manualen. Vid optisk anslutning måste källans utgående ljudformat också stämma med vad sändaren accepterar; dokumenten här räcker inte för att garantera stöd för alla format."
+      },
+      {
+        "kind": "p",
+        "text": "**Linocell kombinerad sändare/mottagare**, artikel 24377, är ett annat exempel på en AUX-baserad produkt. Endast AUX är dokumenterad som ljudingång i källan för den här sändaren. Har din TV enbart optisk utgång ska du därför inte välja den som en direkt ersättning för D4 utan att en tillverkare bekräftar kompatibiliteten. Kontrollera att hörlurarna redan fungerar annars; vi har inte testat produkterna själva eller synkroniseringen i ditt rum."
+      },
+      {
+        "kind": "p",
+        "text": "**Vårt råd:** Välj först anslutning, därefter eventuell modell. Betala inte extra för lågfördröjningsstöd om dina hörlurar inte kan använda samma teknik. Om du är känslig för ljudfördröjning i spel eller film kan en fungerande kabelanslutning vara ett enklare alternativ till vanligt Bluetooth-ljud."
+      },
+      {
+        "kind": "h2",
+        "text": "Mitt köpbeslut"
+      },
+      {
+        "kind": "p",
+        "text": "TV-modell [kod], hörlursmodell [kod]. TV-ljudutgång [Bluetooth/AUX/optisk/RCA/ARC/okänd]. Behöver två samtidiga hörlurar [ja/nej]. Behöver TV-högtalare samtidigt [ja/nej]. Fördröjning känslig [ja/nej]. Beslut [köp inget / analog TX-kandidat / optisk TX-kandidat efter formatkontroll / vänta]. Nästa kontroll [manual, port, hörlurarnas kodek eller provlyssning]."
+      },
+      {
+        "kind": "h2",
+        "text": "Källor och transparens"
+      },
+      {
+        "kind": "ul",
+        "items": [
+          "[Samsung, TV-ljudanslutning](https://www.samsung.com/se/tvs/smart-tv/smart-hub-and-apps/), läst 26 dec 2026; modellberoende Bluetooth-ljudutgång och meny.",
+          "[Samsung, direkt parkoppling med TV](https://www.samsung.com/uk/support/tv-audio-video/how-to-connect-bluetooth-devices-to-your-samsung-tv/), läst 26 dec 2026; kontrollera modellens Bluetooth-ljudstöd; en USB-adapter fungerar inte automatiskt som Bluetooth-ljudenhet.",
+          "[Sony, WH-CH720N support](https://www.sony.se/electronics/kom-igang-med-dina-wh-ch720n), läst 26 dec 2026; kontrollera A2DP i både TV och ljudenhet på modellspecifik sida.",
+          "[Samsung, optisk ljudanslutning](https://www.samsung.com/se/support/tv-audio-video/hur-du-ansluter-externt-ljud-med-en-optisk-kabel/), läst 26 dec 2026; modellberoende port och inställningar.",
+          "[Nikabe D4 produktmanual, PDF-sidor 3 och 7 (tryckta s. 4–5 och 12–13)](https://www.kjell.com/globalassets/mediaassets/833230_23863_manual_en_no_sv.pdf), läst 26 dec 2026; datum ej verifierat; TX/RX och ljudfördröjning.",
+          "[Kjell, Nikabe D4 artikel 23863](https://www.kjell.com/se/produkter/ljud-bild/musikspelare-radio/musikmottagare-sandare/nikabe-bluetooth-audio-transceiver-d4-p23863), och [Linocell artikel 24377](https://www.kjell.com/se/produkter/ljud-bild/musikspelare-radio/musikmottagare-sandare/linocell-kombinerad-bluetooth-mottagare-och-sandare-p24377), kontrollerade 26 dec 2026 för produktidentitet och portar; inga aktuella pris-/lagerpåståenden."
+        ]
+      },
+      {
+        "kind": "p",
+        "text": "Vi utgår från modellspecifika instruktioner, inte påstått eget lyssningstest. Inga prisuppgifter eller annonslänkar i utkastet; framtida godkända annonslänkar måste märkas tydligt och får inte påverka köprådet."
+      }
+    ],
+    "decisions": [
+      [
+        "Bluetooth-ljud till hörlurar fungerar",
+        "Köp inget",
+        "Testa filmens dialog och volym."
+      ],
+      [
+        "3,5 mm AUX/hörlursutgång",
+        "Analog TX-sändare kan passa",
+        "Kontrollera att porten faktiskt skickar ut ljud."
+      ],
+      [
+        "RCA-ljudutgång (OUT)",
+        "Analog TX-sändare kan passa",
+        "Använd lämplig RCA-till-3,5 mm-adapter och kontrollera att kontakten faktiskt är en analog ljudutgång."
+      ],
+      [
+        "Optisk digital ljudutgång",
+        "TX-sändare med optisk ingång kan passa",
+        "Kontrollera TV:ns ljudformat mot sändarens manual; om format/stöd okänt, vänta."
+      ],
+      [
+        "Endast ARC/eARC eller okänd port",
+        "Köp inte den här sändaren ännu",
+        "Bekräfta alternativ lösning och ljudformat för exakt modell."
+      ],
+      [
+        "Två tittare eller samtidig TV-högtalare behövs",
+        "Vänta tills funktionen är bekräftad",
+        "TV-inställningar och sändarens parkopplingsstöd måste bära behovet."
+      ]
+    ]
+  }
+]
