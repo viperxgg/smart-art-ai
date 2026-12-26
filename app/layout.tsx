@@ -17,6 +17,7 @@ import { siteConfig } from "@/lib/site";
 import { organizationSchema, websiteSchema } from "@/lib/site-schema";
 import "./globals.css";
 import {pilotExperience,publicRelease} from "@/lib/buying-pilot/private-gates";
+import {dealsMode} from "@/lib/deals/release";
 import {PilotHeader,PilotBottom,PilotFooter} from "@/app/guider/_components/buying-pilot/PilotChrome";
 
 /**
@@ -144,7 +145,7 @@ export default function RootLayout({
             Hoppa till innehåll
           </a>
           <ElinProvider>
-            {pilotExperience()?<PilotHeader enabled publicMode={publicRelease()}><Header /></PilotHeader>:<Header />}
+            {pilotExperience()?<PilotHeader enabled publicMode={publicRelease()} dealsEnabled={dealsMode()!=="off"}><Header /></PilotHeader>:<Header />}
             {/*
               WebSite + Organization (with FRAMFORM as parentOrganization and
               the responsible editor as Person) on every page — see

@@ -1,0 +1,9 @@
+"use client";
+import Link from "next/link";
+import {useEffect,useState} from "react";
+import styles from "./deals.module.css";
+const KEY="elins-val-saved-deals-v1",EVENT="elins-val-saved-deals:update";
+function read(){try{return localStorage.getItem(KEY)==="nothing-ear-3a"}catch{return false}}
+function useDealSave(){const [saved,setSaved]=useState(false);const [message,setMessage]=useState("");useEffect(()=>{const update=()=>setSaved(read());update();window.addEventListener(EVENT,update);window.addEventListener("storage",update);return()=>{window.removeEventListener(EVENT,update);window.removeEventListener("storage",update)}},[]);function save(v:boolean){try{if(v)localStorage.setItem(KEY,"nothing-ear-3a");else localStorage.removeItem(KEY);window.dispatchEvent(new Event(EVENT));setMessage(v?"Sparat på den här enheten.":"Erbjudandet togs bort.")}catch{setMessage("Webbläsaren tillåter inte att erbjudandet sparas.")}}return {saved,message,save}}
+export function DealSaveButton(){const {saved,message,save}=useDealSave();return <div className={styles.saveControl}><button type="button" className={styles.save} aria-pressed={saved} onClick={()=>save(!saved)}>{saved?"Sparat ✓":"Spara"}</button><span className={styles.sr} role="status">{message}</span></div>}
+export function SavedDeals(){const {saved,message,save}=useDealSave();return <section className={styles.saved} aria-labelledby="saved-deals"><h2 id="saved-deals">Sparade erbjudanden</h2>{saved?<article data-saved-deal><h3>Nothing Ear (3a), svart</h3><p>Kontrollera dagens pris och lager. Vi sparar inte gamla priser som aktuella.</p><div className={styles.btns}><Link href="/erbjudanden" className={styles.primary}>Öppna erbjudandet</Link><button className={styles.save} onClick={()=>save(false)}>Ta bort</button></div></article>:<p>Inga sparade erbjudanden ännu. <Link href="/erbjudanden">Se granskade produktval</Link>.</p>}<span role="status" className={styles.sr}>{message}</span></section>}

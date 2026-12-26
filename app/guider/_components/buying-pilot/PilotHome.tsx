@@ -9,13 +9,13 @@ import {DecisionMatches,queryPlan} from "./DecisionMatches";
 import styles from "./home.module.css";
 const curated=[{id:"headset",title:"Gamingheadset",why:"Passar det din konsol?",className:styles.photoHeadset},{id:"k18",title:"Hårbehandling",why:"Jämför pris per ml",className:styles.photoCare},{id:"usb",title:"USB-C till HDMI",why:"Kontrollera kompatibilitet",className:styles.photoUsb}] as const;
 const examples=[["Gamingheadset","Gamingheadset till Xbox"],["USB-C till HDMI","USB-C till HDMI"],["K18","K18 15 ml eller 50 ml?"]] as const;
-export function PilotHome({guides=[],publicMode=false,children}:{guides?:{href:string;title:string;description:string}[];publicMode?:boolean;children?:ReactNode}){
+export function PilotHome({guides=[],publicMode=false,children,lead}:{guides?:{href:string;title:string;description:string}[];publicMode?:boolean;children?:ReactNode;lead?:ReactNode}){
 const router=useRouter();
 const [query,setQuery]=useState(""),[found,setFound]=useState<ReturnType<typeof intent.search>|null>(null);
 function submit(e:FormEvent){e.preventDefault();const plan=queryPlan(query);if(plan.fallback){router.push("/sok?q="+encodeURIComponent(plan.clean));return}setFound(plan.result)}
 function example(value:string){setQuery(value);setFound(intent.search(value))}
-return <main id="content" tabIndex={-1} className={styles.landing}><div className={styles.wrap}>
-<section className={styles.hero} aria-label={publicMode?"Sök köpguide":"Privat smart sök"}><h1>Vad vill du köpa?</h1><p className={styles.sub}>Hitta rätt produkt för ditt behov. Kontrollera funktion och totalpris före köp.</p>
+return <main id="content" tabIndex={-1} className={styles.landing}><div className={styles.wrap}>{lead}
+<section className={styles.hero} aria-label={publicMode?"Sök köpguide":"Privat smart sök"}>{lead?<h2 className={styles.secondaryHeading}>Vad vill du köpa?</h2>:<h1>Vad vill du köpa?</h1>}<p className={styles.sub}>Hitta rätt produkt för ditt behov. Kontrollera funktion och totalpris före köp.</p>
 <form onSubmit={submit} className={styles.search}><Search aria-hidden="true" size={30}/><label className="sr-only" htmlFor="pilot-query">Beskriv ditt köpbehov</label><input id="pilot-query" value={query} onChange={e=>{setQuery(e.target.value);setFound(null)}} maxLength={300} placeholder="Produkt eller behov"/><button type="submit">Hitta rätt</button></form>
 <div className={styles.examples}><span>Exempel:</span>{examples.map(([label,value])=><button type="button" key={label} onClick={()=>example(value)}>{label}</button>)}</div>
 <p className={styles.status} role="status">{found?.reason}</p>{found&&found.matches.length>0&&<DecisionMatches found={found}/>}

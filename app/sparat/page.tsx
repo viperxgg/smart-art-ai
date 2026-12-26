@@ -5,6 +5,8 @@ import type { Metadata } from "next";
 import { Breadcrumbs, buildBreadcrumbSchema } from "@/components/Breadcrumbs";
 import { JsonLd } from "@/components/JsonLd";
 import { SavedProductsClient } from "@/components/SavedProductsClient";
+import { SavedDeals } from "@/components/deals/DealSave";
+import {dealsMode} from "@/lib/deals/release";
 import { siteConfig } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -54,6 +56,7 @@ export default function SavedPage() {
         </section>
 
         {privatePilot()&&<p className="my-5"><Link href="/mina-val" className="underline">Mina val – sparade köpbeslut</Link>. Listorna sparas separat i webbläsaren.</p>}
+        {dealsMode()!=="off"&&<SavedDeals/>}
         <SavedProductsClient />
       </div>
     </main>
