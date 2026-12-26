@@ -13,19 +13,19 @@ export function SavedProductsClient() {
 
   if (savedProducts.length === 0) {
     return (
-      <section className="rounded-[2.2rem] border border-[#F1D8DD] bg-white/72 p-8 text-center shadow-[0_24px_70px_rgba(185,131,166,0.1)]">
-        <div className="mx-auto grid h-16 w-16 place-items-center rounded-full bg-[#F9E0E3] text-[#B983A6]">
+      <section className="rounded-xl border border-line bg-white p-6 text-center md:p-8">
+        <div className="mx-auto grid h-10 w-10 place-items-center text-wine">
           <Heart size={28} aria-hidden="true" />
         </div>
-        <h2 className="editorial-color-kiss mt-5 font-display text-4xl">
+        <h2 className="mt-2 font-display text-2xl font-bold">
           Inget sparat än
         </h2>
-        <p className="mx-auto mt-4 max-w-xl text-lg leading-8 text-[#6f5a64]">
+        <p className="mx-auto mt-2 max-w-xl text-base leading-relaxed text-ink-soft">
           Du har inte sparat något än – tryck på hjärtat på en produkt du gillar.
         </p>
         <Link
           href="/"
-          className="mt-7 inline-flex min-h-14 items-center justify-center rounded-full bg-wine px-7 font-black text-white transition hover:-translate-y-0.5"
+          className="mt-4 inline-flex min-h-11 items-center justify-center rounded-lg bg-wine px-5 font-semibold text-white transition hover:bg-wine/90"
         >
           Till Elins val
         </Link>
@@ -43,7 +43,7 @@ export function SavedProductsClient() {
               productSlug={product.slug}
               productTitle={product.title}
               variant="remove"
-              className="mx-auto inline-flex min-h-11 items-center justify-center gap-2 rounded-full border border-[#E9CDD3] bg-white/72 px-5 text-sm font-black text-[#9E5E73] transition hover:-translate-y-0.5 hover:bg-white"
+              className="mx-auto inline-flex min-h-11 items-center justify-center gap-2 rounded-lg border border-line bg-white px-5 text-sm font-semibold text-wine transition hover:bg-surface"
             />
           </div>
         ))}

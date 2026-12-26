@@ -29,7 +29,7 @@ function CampaignHero({ home = false,embedded=false }: { home?: boolean;embedded
     <section aria-labelledby={home ? "home-title" : "gisou-title"} className={styles.hero}>
       <div className={styles.heading}>
         <p className={styles.eyebrow}>En liten burk. En rimlig fråga.</p>
-        <Heading id={home ? "home-title" : "gisou-title"}><em>Vad får du</em> i den här lilla burken? <span aria-hidden="true">👀</span></Heading>
+        <Heading id={home ? "home-title" : "gisou-title"}><em>Vad får du</em> i den här lilla burken?</Heading>
       </div>
       <figure className={styles.visual}>
         <span className={styles.imageLabel}>Läppvård på nära håll</span>

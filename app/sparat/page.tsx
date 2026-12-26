@@ -40,14 +40,14 @@ export default function SavedPage() {
           <Breadcrumbs items={breadcrumbItems} />
         </div>
 
-        <section className="mb-8 rounded-[2.4rem] border border-line bg-surface/72 p-7 shadow-[0_28px_80px_rgba(185,131,166,0.12)] md:p-10">
-          <p className="text-sm font-black uppercase tracking-[0.16em] text-rose">
+        <section className="mb-5 rounded-xl border border-line bg-surface p-5 md:p-7">
+          <p className="text-xs font-semibold uppercase tracking-wide text-rose">
             Lokalt i din webbläsare
           </p>
-          <h1 className="editorial-color-kiss mt-4 font-display text-5xl leading-[1.02] tracking-[-0.04em] sm:text-7xl">
+          <h1 className="mt-2 font-display text-3xl leading-tight sm:text-4xl">
             Sparat
           </h1>
-          <p className="mt-6 max-w-2xl text-xl leading-9 text-ink-soft">
+          <p className="mt-3 max-w-2xl text-base leading-relaxed text-ink-soft">
             Dina sparade produkter lagras bara i den här webbläsaren med
             localStorage. Inget konto, ingen cookie och ingen serverlista.
           </p>

@@ -2,7 +2,33 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { HomeProductCard } from "@/components/HomeProductCard";
 import { curatedHomeProducts, newHomeOffers, selectHomeProducts } from "@/lib/home-products";
-import { GisouHomeFeature } from "@/components/GisouCampaign";
+
+const decisionShortcuts = [
+  { title: "Airwrap eller varmluftsborste?", detail: "Välj efter hur du vill forma håret.", href: "/guider/dyson-airwrap-eller-varmluftsborste" },
+  { title: "Billiga eller dyra träningsband?", detail: "Jämför motstånd, material och användning.", href: "/guider/traningsband-dyrt-vs-billigt" },
+  { title: "Behöver du en bagagevåg?", detail: "Kontrollera vad biljetten tillåter först.", href: "/guider/bagagevag-vart-det" },
+] as const;
+
+function DecisionShortcuts({ embedded }: { embedded: boolean }) {
+  const Heading = embedded ? "h2" : "h1";
+  return (
+    <section aria-labelledby="decision-shortcuts-title" className="mb-8 rounded-xl border border-[#d6e0ef] bg-[#f2f6fc] px-4 py-4 text-[#091934] sm:px-6 sm:py-5 md:mb-10">
+      <Heading id="decision-shortcuts-title" className="text-xl font-bold tracking-tight sm:text-2xl">Är det värt att köpa nytt?</Heading>
+      <p className="mt-1 text-sm leading-relaxed text-[#465875]">Börja med det du behöver, innan du betalar för en dyrare produkt.</p>
+      <ul className="mt-3 grid gap-0 border-t border-[#d6e0ef] sm:grid-cols-3 sm:gap-4">
+        {decisionShortcuts.map(({ title, detail, href }) => (
+          <li key={href} className="border-b border-[#d6e0ef] last:border-b-0 sm:border-b-0 sm:border-r sm:pr-4 sm:last:border-r-0 sm:last:pr-0">
+            <Link href={href} className="group block min-h-11 rounded-sm py-3 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0645db]">
+              <span className="block font-semibold leading-snug text-[#0645db] underline underline-offset-4 group-hover:text-[#123b9e]">{title}</span>
+              <span className="mt-1 block text-sm leading-relaxed text-[#465875]">{detail}</span>
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
+}
+
 
 const comparisons = [
   {
@@ -33,7 +59,7 @@ export function ConsumerHome({embedded=false}:{embedded?:boolean}={}) {
       <div className="mx-auto max-w-6xl px-5 pb-16 pt-6 md:px-8 md:pt-14">
         <p className="mb-6 text-xs leading-relaxed text-ink-soft">Annons / Reklam för KICKS, NordicFeel och Kjell & Company. Som Amazon-associates tjänar vi pengar på kvalificerade köp.</p>
         {!embedded&&<p className="mb-8 font-display text-xl font-bold md:hidden">Elins val</p>}
-        <GisouHomeFeature embedded={embedded}/>
+        <DecisionShortcuts embedded={embedded} />
 
         {curated.length + recent.length > 0 ? <section id="utvalda-produkter" aria-labelledby="products-title" className="mb-12 scroll-mt-28 border-t border-line pt-8 md:mb-16">
           <div className="max-w-2xl">

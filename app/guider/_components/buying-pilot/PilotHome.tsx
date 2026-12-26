@@ -25,7 +25,7 @@ return <main id="content" tabIndex={-1} className={styles.landing}><div classNam
 <p className={styles.footnote}>Köpguider med tydliga källor · Ingen inloggning behövs</p>
 <nav aria-label="Kategorier" className={styles.catalogNav}><span>Utforska</span><Link href="/skonhet">Skönhet</Link><Link href="/halsa">Hälsa</Link><Link href="/traning">Träning</Link><Link href="/kategorier">Alla kategorier</Link></nav>
 <section className={styles.existing} aria-labelledby="existing-guides"><h2 id="existing-guides">Vanliga köpval</h2><ul><li><Link href="/skonhet/cerave-eller-cetaphil">CeraVe eller Cetaphil?</Link><p>Rengöring för torr eller känslig hud.</p></li><li><Link href="/halsa/luftfuktare-eller-luftrenare">Luftfuktare eller luftrenare?</Link><p>Välj efter vilket problem du behöver lösa.</p></li><li><Link href="/guider/kettlebell-mjuk-vs-gjutjarn">Mjuk kettlebell eller gjutjärn?</Link><p>Kontrollera vikt, grepp och träning.</p></li></ul></section>
-{guides.length>0&&<section className={styles.more}><h2>Fler köpguider</h2><ul>{guides.map(g=><li key={g.href}><Link href={g.href}>{g.title}</Link><p>{g.description}</p></li>)}</ul></section>}
+{guides.length>0&&<section className={styles.more} aria-labelledby="more-guides"><h2 id="more-guides">Fler köpguider</h2><ul>{guides.map(g=><li key={g.href}><Link href={g.href}><h3>{g.title}</h3><p>{g.description}</p></Link></li>)}</ul></section>}
 {children}
 </div></main>
 }
