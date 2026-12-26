@@ -1,0 +1,5 @@
+import "server-only";
+import {getMerchantOffer} from "@/lib/merchant-offers";
+import {deal} from "./release";
+/** Only the already approved exact canonical merchant offer. No link generation, no click. */
+export function nothingEarBuyLink(){const o=getMerchantOffer(deal.slug,"kjell");if(!o||o.linkKind!=="affiliate"||o.productSlug!==deal.slug)return null;try{const u=new URL(o.href),p=u.searchParams;if(u.protocol!=="https:"||u.hostname!=="ion.kjell.com"||u.port||u.username||u.password||u.hash||u.pathname!=="/t/t"||[...p.keys()].sort().join()!=="a,as,epi,t,tk,url"||p.get("t")!=="2"||p.get("tk")!=="1"||!/^\d+$/.test(p.get("a")||"")||!/^\d+$/.test(p.get("as")||"")||!p.get("epi"))return null;const target=new URL(p.get("url")||"");const exactPaths=new Set([new URL(deal.source).pathname,"/se/produkter/ljud-bild/horlurar-headset/brusreducerande-horlurar/nothing-ear-3a-tradlosa-horlurar-svart-p21994"]);if(target.protocol!=="https:"||target.hostname!=="www.kjell.com"||target.port||target.username||target.password||target.search||target.hash||!exactPaths.has(target.pathname))return null;return u.href;}catch{return null;}}
