@@ -1,3 +1,4 @@
+import { consumerEvidenceCopy } from "@/lib/consumer-evidence-copy";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { isBrandProductSource } from "@/lib/legacy-merchant-paths";
@@ -15,11 +16,11 @@ export function DecisionCard({ decision, merchantActions, markBrandSources = fal
           <article key={option.productSlug} className="rounded-xl border border-line p-5">
             <h3 className="font-display text-xl font-bold">{option.model}</h3>
             <dl className="mt-4 space-y-4 leading-relaxed">
-              <div><dt className="font-bold">Välj om …</dt><dd>{option.chooseIf}</dd></div>
-              <div><dt className="font-bold">Avstå om …</dt><dd>{option.avoidIf}</dd></div>
+              <div><dt className="font-bold">Välj om …</dt><dd>{consumerEvidenceCopy(option.chooseIf)}</dd></div>
+              <div><dt className="font-bold">Avstå om …</dt><dd>{consumerEvidenceCopy(option.avoidIf)}</dd></div>
             </dl>
             <DecisionProductImage productSlug={option.productSlug} model={option.model} />
-            <p className="mt-4 border-t border-line pt-3 text-sm leading-relaxed text-ink-soft"><span className="font-bold">Modell och variant: </span>{option.variant}</p>
+            <p className="mt-4 border-t border-line pt-3 text-sm leading-relaxed text-ink-soft"><span className="font-bold">Modell och variant: </span>{consumerEvidenceCopy(option.variant)}</p>
             <p className="mt-4 text-sm">Underlag: {option.sourceIds.map((id, index) => (
               <span key={id}>{index ? ", " : ""}<a href={`#decision-source-${id}`} className="text-wine underline underline-offset-4">{id}</a></span>
             ))}</p>
@@ -31,9 +32,9 @@ export function DecisionCard({ decision, merchantActions, markBrandSources = fal
         <div><dt className="font-bold">När behöver du inte köpa något?</dt><dd>{decision.noPurchaseWhen}</dd></div>
       </dl>
       <dl className="mt-6 space-y-5 border-t border-line pt-5 text-sm leading-relaxed">
-        <div><dt className="font-bold">Att kontrollera i Sverige</dt><dd>{decision.swedishContext}</dd></div>
-        <div><dt className="font-bold">Vad har vi testat?</dt><dd>{decision.testing}</dd></div>
-        <div><dt className="font-bold">Vad vet vi inte?</dt><dd>{decision.limitations}</dd></div>
+        <div><dt className="font-bold">Att kontrollera i Sverige</dt><dd>{consumerEvidenceCopy(decision.swedishContext)}</dd></div>
+        <div><dt className="font-bold">Vad har vi testat?</dt><dd>{consumerEvidenceCopy(decision.testing)}</dd></div>
+        <div><dt className="font-bold">Vad vet vi inte?</dt><dd>{consumerEvidenceCopy(decision.limitations)}</dd></div>
       </dl>
       <details className="mt-6 border-t border-line pt-3" data-decision-sources>
       <summary className="min-h-11 cursor-pointer py-3 font-bold text-wine focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-wine">Källor och vad de styrker ({decision.sources.length})</summary>

@@ -22,7 +22,7 @@ export function LegacyMerchantPath({ options, productPaths }: { options: readonl
     const record = getProductRecord(id);
     if (!record) return [];
     if (record.selected) return selectedProductSchema(getSelectedProduct(id), now)["@graph"].filter(node => node["@type"] === "Product");
-    const offers = getMerchantOffers(id).filter(offer => offer.price && getVerifiedMerchantPrice(offer.price, now)
+    const offers = getMerchantOffers(id).filter(offer => offer.price && getVerifiedMerchantPrice(offer.price, now, offer)
       && offer.availability === "https://schema.org/InStock" && Date.parse(offer.availabilityCheckedAt) <= now)
       .map(offer => ({ "@type": "Offer", url: offer.href, price: offer.price!.amount, priceCurrency: "SEK", availability: offer.availability, seller: { "@type": "Organization", name: offer.merchantName } }));
     return offers.length ? [{ "@type": "Product", "@id": `${siteConfig.url}${record.path}#product`, name: record.name, image: `${siteConfig.url}${record.image.src}`, ...(record.gtin ? { gtin13: record.gtin } : {}), offers }] : [];
@@ -40,7 +40,7 @@ export function LegacyMerchantPath({ options, productPaths }: { options: readonl
         const hasOffers = offers.length > 0 || selectedAmazon || catalogAmazon;
         return <div key={option.productSlug} className="min-w-0" data-legacy-product={option.productSlug}>
           <h4 className="text-sm font-semibold">{getProductRecord(id)?.name ?? option.model}</h4>
-          {getProductRecord(id) ? <p className="mt-1 text-xs text-ink-soft">Verifierade erbjudanden gäller {getProductRecord(id)!.variant}. Kontrollera förpackningen hos butiken.</p> : null}
+          {getProductRecord(id) ? <p className="mt-1 text-xs text-ink-soft">Produktunderlaget gäller {getProductRecord(id)!.variant}. Kontrollera förpackningen hos butiken.</p> : null}
           {offers.map(offer => <div key={offer.merchantId}>
             <MerchantAction href={offer.href} merchant={offer.merchantId} product={id} placement="legacy-cta" label={getMerchantOfferPresentation(offer, now).ctaLabel} disclosure={`Annons / Reklam för ${offer.merchantName}`} />
             <MerchantOfferStatus offer={offer} now={now} />

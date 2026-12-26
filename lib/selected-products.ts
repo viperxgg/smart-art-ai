@@ -42,11 +42,11 @@ export function getSelectedOfferState(product: SelectedProduct, now = Date.now()
   };
 }
 
-// A missed weekly review preserves the dated display. An ended campaign cannot
-// remain an actionable structured Offer unless a later observation confirms it.
+// Structured Offer requires fresh, permitted evidence; ended campaigns are not active.
 export function hasCurrentStructuredPrice(product: SelectedProduct, now = Date.now()) {
-  const price = getMerchantOffer(product.id)?.price;
-  if (!price || !getVerifiedMerchantPrice(price, now)) return false;
+  const offer = getMerchantOffer(product.id);
+  const price = offer?.price;
+  if (!price || !offer || !getVerifiedMerchantPrice(price, now, offer)) return false;
   return !product.campaignEndsAt || Date.parse(product.campaignEndsAt) > now
     || Date.parse(price.checkedAt) > Date.parse(product.campaignEndsAt);
 }
@@ -54,7 +54,7 @@ export function hasCurrentStructuredPrice(product: SelectedProduct, now = Date.n
 export function selectedProductSchema(product: SelectedProduct, now = Date.now()) {
   const url = `${siteConfig.url}${product.path}`;
   const heading = product.heading ?? product.shortName;
-  const offers = getMerchantOffers(product.id).filter(offer => offer.price && getVerifiedMerchantPrice(offer.price, now)
+  const offers = getMerchantOffers(product.id).filter(offer => offer.price && getVerifiedMerchantPrice(offer.price, now, offer)
     && offer.availability && Number.isFinite(Date.parse(offer.availabilityCheckedAt)) && Date.parse(offer.availabilityCheckedAt) <= now
     && offer.availability !== "https://schema.org/OutOfStock"
     && (!product.campaignEndsAt || Date.parse(product.campaignEndsAt) > now || Date.parse(offer.price.checkedAt) > Date.parse(product.campaignEndsAt)))

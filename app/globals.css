@@ -1280,3 +1280,28 @@ body {
     color: var(--color-rose-text);
   }
 }
+
+/* Private V007 shell only: same cobalt editorial system on existing consumer routes. */
+body[data-private-pilot="true"]{--color-bg:#fff;--color-surface:#f7f9fc;--color-ink:#091934;--color-ink-soft:#526078;--color-line:#d8e0ea;--color-rose:#0646db;--color-rose-text:#1844a5;--color-rose-soft:#dce7ff;--color-wine:#123b9e;--color-mid:#0646db;--color-violet:#3559a5;--muted:#526078;--gradient-signature:linear-gradient(105deg,#071633,#123b9e);background:#fff;color:#091934}
+body[data-private-pilot="true"] main .font-display{font-family:var(--font-inter),Arial,sans-serif;letter-spacing:-.04em;text-shadow:none}
+body[data-private-pilot="true"] main .font-display::first-letter{color:inherit}
+body[data-private-pilot="true"] main :where(h1,h2,h3).editorial-color-kiss{color:#091934;text-shadow:none}
+body[data-private-pilot="true"] :focus-visible{outline-color:#0646db}
+@media(max-width:767px){body[data-private-pilot="true"]{padding-bottom:0}}
+body[data-private-pilot="true"] [class*="bg-[#FFF9F7]"]{background-color:#fff}
+body[data-private-pilot="true"] [class*="bg-[#FFF4F5]"]{background-color:#f3f6fb}
+body[data-private-pilot="true"] [class*="bg-[#FFF1F3]"]{background-color:#edf3fc}
+body[data-private-pilot="true"] [class*="bg-[#FDE8EC]"]{background-color:#edf3fc}
+body[data-private-pilot="true"] [class*="bg-[#FFF0F2]"]{background-color:#eef4fc}
+body[data-private-pilot="true"] [class*="bg-[#D8788D]"]{background-color:#0646db}
+body[data-private-pilot="true"] [class*="text-[#6f5a64]"]{color:#526078}
+body[data-private-pilot="true"] [class*="text-[#4B2838]"]{color:#091934}
+body[data-private-pilot="true"] [class*="text-[#3E2F3A]"]{color:#091934}
+body[data-private-pilot="true"] [class*="text-[#D8788D]"]{color:#1844a5}
+body[data-private-pilot="true"] [class*="text-[#B983A6]"]{color:#3559a5}
+body[data-private-pilot="true"] [class*="text-[#A53D55]"]{color:#1844a5}
+body[data-private-pilot="true"] [class*="text-[#6b4755]"]{color:#526078}
+body[data-private-pilot="true"] [class*="text-[#5f4a54]"]{color:#526078}
+body[data-private-pilot="true"] [class*="border-[#F1D8DD]"]{border-color:#d8e0ea}
+body[data-private-pilot="true"] [class*="border-[#D8788D]"]{border-color:#9db4eb}
+body[data-private-pilot="true"] [class*="border-[#B983A6]"]{border-color:#a6b8dc}

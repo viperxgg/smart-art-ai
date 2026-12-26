@@ -16,6 +16,8 @@ import { defaultOgImage } from "@/lib/metadata";
 import { siteConfig } from "@/lib/site";
 import { organizationSchema, websiteSchema } from "@/lib/site-schema";
 import "./globals.css";
+import {pilotExperience,publicRelease} from "@/lib/buying-pilot/private-gates";
+import {PilotHeader,PilotBottom,PilotFooter} from "@/app/guider/_components/buying-pilot/PilotChrome";
 
 /**
  * Google Analytics 4 is entirely env-driven: unset NEXT_PUBLIC_GA_ID (the
@@ -23,7 +25,8 @@ import "./globals.css";
  * below — the consent-default script, gtag.js, the cookie banner, and the
  * amazon_click listener — simply doesn't render. Zero footprint until set.
  */
-const gaId = process.env.NEXT_PUBLIC_GA_ID?.trim() || undefined;
+// Public pilot avoids sending raw buyer queries/budgets in page-view URLs. Legacy analytics restored when release flag is off.
+const gaId = publicRelease()?undefined:(process.env.NEXT_PUBLIC_GA_ID?.trim() || undefined);
 
 const inter = Inter({
   variable: "--font-inter",
@@ -91,7 +94,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="sv" className={`${inter.variable} ${playfair.variable}`}>
-      <body>
+      <body data-private-pilot={pilotExperience()?"true":undefined}>
         {gaId ? (
           // Google Consent Mode v2 default — MUST run before gtag.js's own
           // config call so GA starts in denied mode for first-time visitors.
@@ -142,7 +145,7 @@ export default function RootLayout({
             Hoppa till innehåll
           </a>
           <ElinProvider>
-            <Header />
+            {pilotExperience()?<PilotHeader enabled publicMode={publicRelease()}><Header /></PilotHeader>:<Header />}
             {/*
               WebSite + Organization (with FRAMFORM as parentOrganization and
               the responsible editor as Person) on every page — see
@@ -150,8 +153,8 @@ export default function RootLayout({
             */}
             <JsonLd data={[websiteSchema, organizationSchema]} />
             {children}
-            <SiteFooter />
-            <BottomNav />
+            {pilotExperience()?<PilotFooter enabled><SiteFooter /></PilotFooter>:<SiteFooter />}
+            {pilotExperience()?<PilotBottom enabled><BottomNav /></PilotBottom>:<BottomNav />}
           </ElinProvider>
           {gaId ? (
             <>

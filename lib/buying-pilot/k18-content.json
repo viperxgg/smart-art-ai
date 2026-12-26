@@ -1,0 +1,88 @@
+{
+  "id": "k18",
+  "path": "/guider/k18-storleksval",
+  "action": "ADD_NEW_PRIVATE",
+  "status": "PRIVATE_READY",
+  "priority": 2,
+  "title": "K18 15 ml eller 50 ml? Jämför totalpris och pris/ml",
+  "meta": "Räkna på frakt, budget och mängd innan du väljer storlek på K18. Se när miniförpackningen passar bättre än den större.",
+  "h1": "K18: 15 ml eller 50 ml – vilken storlek lönar sig?",
+  "lead": "Den större flaskan är bara billigare per ml om totalpriset delat med 50 är mindre än miniflaskans totalpris delat med 15. För dig som provar första gången kan den mindre vara klokare även om varje ml kostar mer.",
+  "fit": "Välj storleken som ryms inom budgeten. När du vet att produkten passar din rutin kan den större ge lägre kostnad per ml, beroende på dina priser.",
+  "wait": "Om du inte vet om produkten passar din hårvårdsrutin, jämför inte bara rabattsiffror. Kontrollera originalprodukten och lägsta totalkostnad inklusive frakt.",
+  "avoid": "Undvik att jämföra oljan, doftvariant, paket eller en annan volym som om de vore samma produkt. Köp inte större än du tänker använda.",
+  "alternative": "Använd befintlig produkt tills den tar slut eller välj en mindre förpackning om budget och provbehov är viktigare än pris per ml.",
+  "sections": [
+    {
+      "heading": "Räkna utan lockpris",
+      "body": "Ange butikens produktpris och frakt, efter faktiskt tillgänglig rabatt. Vi visar totalpris och kostnad per ml. Inget pris är förifyllt."
+    },
+    {
+      "heading": "Välj rätt pumpflaska",
+      "body": "K18 anger 3–9 pumptryck för 15 ml och 1–3 för 50 ml beroende på hårmängd. Det innebär inte att antalet pumptryck är jämförbart; vi uppskattar inte behandlingar per flaska."
+    },
+    {
+      "heading": "Vi jämför två specifika volymer",
+      "body": "15 ml (KICKS EAN 0858511001289, art. 94113808) och 50 ml (EAN 0858511001128, art. 94113807 enligt tidigare verifierad listing). Bekräfta exakt variant på förpackningen. Vi har inte jämfört produktens faktiska effekt i eget test."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.k18hair.com/pages/how-to",
+      "role": "manufacturer",
+      "claim": "Different instructions for mini and full pump",
+      "checked": "2026-12-26",
+      "mode": "public source reviewed"
+    },
+    {
+      "url": "https://www.k18hair.com/products/leave-in-molecular-repair-hair-mask-15ml",
+      "role": "manufacturer",
+      "claim": "15 ml product size",
+      "checked": "2026-12-26",
+      "mode": "public source reviewed"
+    },
+    {
+      "url": "https://www.k18hair.com/products/leave-in-molecular-repair-hair-mask-50-ml",
+      "role": "manufacturer",
+      "claim": "50 ml product size",
+      "checked": "2026-12-26",
+      "mode": "public source reviewed"
+    },
+    {
+      "url": "https://www.kicks.se/k18-leave-in-repair-hair-mask-15-ml",
+      "role": "retailer",
+      "claim": "15 ml listing and previously verified EAN/artikelnummer",
+      "checked": "2026-12-26",
+      "mode": "prior local r2 evidence; current offer not checked"
+    },
+    {
+      "url": "https://www.kicks.se/k18-leave-in-repair-hair-mask-50-ml",
+      "role": "retailer",
+      "claim": "50 ml listing and prior EAN/artikelnummer",
+      "checked": "2026-12-26",
+      "mode": "prior local r2 evidence; current offer not checked"
+    }
+  ],
+  "related": [],
+  "offer": {
+    "enabled": false,
+    "url": null,
+    "price_sek": null,
+    "stock": null,
+    "discount": null,
+    "reason": "WAIT_ENTITLEMENT_AND_AUTHORIZED_FRESH_OFFER"
+  },
+  "decisionInputs": [
+    "trial or repeat",
+    "price15",
+    "shipping15",
+    "price50",
+    "shipping50",
+    "budget"
+  ],
+  "evidenceIdentity": "Original K18 mask 15 vs 50 ml; EAN identities from prior validated r2, verify live entitlement and product package",
+  "demand": {
+    "intent": "Exakt produkt- och volymjämförelse, t.ex. K18 15 eller 50 ml",
+    "signal": "KICKS category and Swedish listings observed; not proof of search volume."
+  }
+}

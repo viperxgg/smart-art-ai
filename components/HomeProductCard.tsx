@@ -13,12 +13,12 @@ export function HomeProductCard({ product, recent = false }: { product: HomeProd
   const amazon = getAmazonOffer(offer.productSlug);
   const placement = recent ? "home-new-offer" : "home-curated";
   const presentation = getMerchantOfferPresentation(offer);
-  if (!image || !offer.price) return null;
+  if (!image) return null;
   return (
     <article className="flex min-w-0 flex-col overflow-hidden rounded-3xl border border-line bg-surface" data-home-product={offer.productSlug}>
       <div className="flex items-center justify-between gap-3 px-6 pb-3 pt-5">
         <p className="text-xs font-bold uppercase tracking-wider text-wine">{product.category}</p>
-        <span className="rounded-full bg-bg px-3 py-1 text-xs font-semibold text-wine">{recent ? "Nytt hos oss" : "Utvalt att läsa om"}</span>
+        <span className="rounded-full bg-bg px-3 py-1 text-xs font-semibold text-wine">{recent ? "Fler produktval" : "Utvalt att läsa om"}</span>
       </div>
       <Link href={product.href} className="mx-5 block rounded-2xl bg-white p-5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-wine" aria-label={product.linkLabel}>
         <Image src={image.src} alt={image.alt} width={image.width} height={image.height} unoptimized className="h-56 w-full object-contain sm:h-64" />

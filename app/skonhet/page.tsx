@@ -150,7 +150,7 @@ export default function SkonhetHubPage() {
             {
               href: "/skonhet/gisou-lappmask-vad-far-du",
               label: "Gisous läppmask",
-              text: "299 kr för en liten burk? Se vad du får och om den passar din rutin.",
+              text: "Vad får du i den lilla burken? Se vad du får och om den passar din rutin.",
             },
             {
               href: "/skonhet/varmluftsborste",

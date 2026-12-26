@@ -45,7 +45,7 @@ const methodSections = [
     id: "priser",
     title: "Daterade priser och veckovis kontroll",
     paragraphs: [
-      "Vår rutin är att granska produktpriser varje måndag klockan 09.00, svensk tid. Ett visat partnerpris är en daterad observation för en bestämd variant och butik. Vi kontrollerar också om priset kräver medlemskap, flera varor eller andra villkor. Texten Senast kontrollerat pris anger när kontrollen faktiskt lyckades; butikens pris vid köpet gäller.",
+      "Vi visar bara ett numeriskt partnerpris när uppgiften är aktuell, verifierad för rätt variant och butik och får visas. Om kontrollen saknas, är för gammal eller har villkor visar vi i stället att det aktuella priset behöver kontrolleras. Butikens pris vid köpet gäller.",
       "Om en kontroll misslyckas behåller vi det senast verifierade priset och dess ursprungliga datum. Ett passerat måndagsdatum betyder alltså inte att priset nyligen har kontrollerats. Amazon visas tills vidare med en länk för att kontrollera priset hos Amazon, utan ett manuellt inskrivet belopp. Fakta granskade avser guidens faktaunderlag och ska inte förväxlas med prisets kontrolldatum eller ett löfte om aktuellt lager.",
     ],
   },

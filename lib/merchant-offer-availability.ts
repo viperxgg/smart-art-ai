@@ -11,17 +11,17 @@ export function isVerifiedOutOfStock(offer: AvailabilityOffer, now = Date.now())
   return offer.availability === OUT_OF_STOCK
     && Number.isFinite(now)
     && Number.isFinite(checkedAt)
-    && checkedAt <= now;
+    && checkedAt <= now && now - checkedAt <= 60 * 60 * 1000;
 }
 
 export function getMerchantOfferPresentation(offer: AvailabilityOffer, now = Date.now()) {
   const outOfStock = isVerifiedOutOfStock(offer, now);
-  const checkedDate = new Intl.DateTimeFormat("sv-SE", {
+  const checkedDate = outOfStock ? new Intl.DateTimeFormat("sv-SE", {
     day: "numeric",
     month: "long",
     year: "numeric",
     timeZone: "Europe/Stockholm",
-  }).format(new Date(offer.availabilityCheckedAt));
+  }).format(new Date(offer.availabilityCheckedAt)) : null;
 
   return {
     outOfStock,

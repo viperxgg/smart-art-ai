@@ -1,0 +1,65 @@
+{
+  "id": "usb",
+  "path": "/guider/usb-c-till-hdmi",
+  "action": "ADD_NEW_PRIVATE",
+  "status": "PRIVATE_READY",
+  "priority": 1,
+  "title": "USB-C till HDMI: fungerar adaptern med min enhet?",
+  "meta": "Kontrollera om din mobil eller dator kan skicka bild genom USB-C. Undvik en felköpt HDMI-adapter och se vad du behöver för 4K.",
+  "h1": "USB-C till HDMI – fungerar det med din enhet?",
+  "lead": "USB-C är kontakten, inte ett löfte om bild. En vanlig USB-C–HDMI-adapter kräver att rätt port kan skicka DisplayPort-bild. Kontrollera det först, så slipper du köpa en adapter som inte kan fungera.",
+  "fit": "Din exakta enhet och port har direkt bildutgång, skärmen tar emot HDMI och önskad upplösning stöds i hela kedjan. Plexgear 65795 är en möjlig kandidat för upp till 4K/60 Hz.",
+  "wait": "Vet du bara att datorn har USB-C? Ta fram modellnumret och kontrollera portens bildstöd i tillverkarens specifikation.",
+  "avoid": "Välj inte denna kabelväg om USB-C-porten saknar bildutgång. Välj inte adaptern för högre bildfrekvens än dess angivna gräns.",
+  "alternative": "Använd datorns befintliga HDMI-uttag om det finns, eller trådlös skärmspegling där utrustning och innehåll stöder det.",
+  "sections": [
+    {
+      "heading": "Vilken iPhone har du?",
+      "body": "Apple anger stöd för 15-, 16- och 17-familjerna med undantag för 16e och 17e; iPhone Air finns inte i den aktuella listan för direkt bild. Dokumentationen listar även 18 Pro och Duo. Välj din exakta modell; ny eller okänd modell måste kontrolleras."
+    },
+    {
+      "heading": "Ingen bild trots rätt kontakt?",
+      "body": "Kontrollera att rätt HDMI-ingång är vald, att kabeln och skärmen klarar upplösningen, och att porten stöder bild. App- eller innehållsskydd kan göra att viss video inte kan visas. Köp inte ännu en adapter innan orsaken är klar."
+    },
+    {
+      "heading": "Om 4K/60 Hz",
+      "body": "65795 anges för högst 4K vid 60 Hz. Enhet, HDMI-kabel, skärm och vald inställning måste också stödja detta. Vi har inte själva testat kombinationen."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://support.apple.com/sv-se/105099",
+      "role": "manufacturer",
+      "claim": "External screen compatibility and HDMI capability; updated Swedish source as of Oct 2026",
+      "checked": "2026-12-26",
+      "mode": "public source reviewed"
+    },
+    {
+      "url": "https://www.kjell.com/se/varumarken/plexgear/dator/kablar-adaptrar/usb-adaptrar-kontakter/usb-adaptrar/plexgear-adapter-usb-c-till-hdmi-p65795",
+      "role": "brand retailer",
+      "claim": "SKU 65795, direct DisplayPort Alt Mode, stated 4K/60 Hz",
+      "checked": "2026-12-26",
+      "mode": "cached public specification, not live offer"
+    }
+  ],
+  "related": [],
+  "offer": {
+    "enabled": false,
+    "url": null,
+    "price_sek": null,
+    "stock": null,
+    "discount": null,
+    "reason": "WAIT_ENTITLEMENT_AND_AUTHORIZED_FRESH_OFFER"
+  },
+  "decisionInputs": [
+    "exact device model",
+    "direct DP Alt Mode yes/no/unknown",
+    "HDMI target",
+    "resolution and refresh"
+  ],
+  "evidenceIdentity": "Plexgear SKU 65795; retailer identity and product spec not live offer",
+  "demand": {
+    "intent": "Köparen behöver omedelbart lösa ett kompatibilitetsproblem; exempel på fråga: USB-C HDMI ingen bild",
+    "signal": "Swedish Apple and Kjell content exists; post-Christmas setup seasonal hypothesis, no product query volume verified."
+  }
+}

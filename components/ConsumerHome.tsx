@@ -25,18 +25,19 @@ const comparisons = [
   },
 ] as const;
 
-export function ConsumerHome() {
+export function ConsumerHome({embedded=false}:{embedded?:boolean}={}) {
   const { curated, recent } = selectHomeProducts(curatedHomeProducts, newHomeOffers);
+  const Container=embedded?"section":"main";
   return (
-    <main id="content" tabIndex={-1} className="min-h-screen bg-bg text-ink">
+    <Container id={embedded?undefined:"content"} tabIndex={embedded?undefined:-1} className={embedded?"bg-bg text-ink":"min-h-screen bg-bg text-ink"}>
       <div className="mx-auto max-w-6xl px-5 pb-16 pt-6 md:px-8 md:pt-14">
         <p className="mb-6 text-xs leading-relaxed text-ink-soft">Annons / Reklam för KICKS, NordicFeel och Kjell & Company. Som Amazon-associates tjänar vi pengar på kvalificerade köp.</p>
-        <p className="mb-8 font-display text-xl font-bold md:hidden">Elins val</p>
-        <GisouHomeFeature />
+        {!embedded&&<p className="mb-8 font-display text-xl font-bold md:hidden">Elins val</p>}
+        <GisouHomeFeature embedded={embedded}/>
 
         {curated.length + recent.length > 0 ? <section id="utvalda-produkter" aria-labelledby="products-title" className="mb-12 scroll-mt-28 border-t border-line pt-8 md:mb-16">
           <div className="max-w-2xl">
-            <p className="text-xs font-bold uppercase tracking-widest text-wine">Bilden, priset och det viktiga före köp</p>
+            <p className="text-xs font-bold uppercase tracking-widest text-wine">Bilden, modellen och det viktiga före köp</p>
             <h2 id="products-title" className="mt-3 font-display text-3xl font-bold sm:text-4xl">Utvalda produkter att läsa mer om</h2>
             <p className="mt-3 leading-relaxed text-ink-soft">Se vem produkten kan passa och vad du behöver tänka på. Välj butik för samma modell och storlek, och kontrollera pris och frakt före köp.</p>
             <p className="mt-4 text-xs leading-relaxed text-ink-soft">Annonsinformation: Produkterna länkar till anslutna butiker. Elins val kan få ersättning när du handlar via länkarna.</p>
@@ -79,6 +80,6 @@ export function ConsumerHome() {
           <p className="mt-6 text-sm leading-relaxed text-ink-soft">Annonsinformation: Webbplatsen innehåller affiliatelänkar. Elins val kan få ersättning när du handlar via dem. Elin är en AI-assistent och kan göra fel.</p>
         </section>
       </div>
-    </main>
+    </Container>
   );
 }

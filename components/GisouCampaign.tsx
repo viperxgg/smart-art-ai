@@ -20,15 +20,16 @@ function MerchantLink({ placement }: { placement: string }) {
 }
 
 function PriceNote() {
-  return <p className={styles.priceNote}>Senast kontrollerat: {product.price.amount} kr hos KICKS, <time dateTime={product.price.checkedAt}>{formatSwedishDate(product.price.checkedAt.slice(0, 10))}</time>. Frakt kan tillkomma. Butikens pris vid köpet gäller.</p>;
+  return <p className={styles.priceNote}>Aktuellt pris är inte verifierat. Kontrollera pris och frakt hos KICKS.</p>;
 }
 
-function CampaignHero({ home = false }: { home?: boolean }) {
+function CampaignHero({ home = false,embedded=false }: { home?: boolean;embedded?:boolean }) {
+  const Heading=embedded?"h2":"h1";
   return (
     <section aria-labelledby={home ? "home-title" : "gisou-title"} className={styles.hero}>
       <div className={styles.heading}>
         <p className={styles.eyebrow}>En liten burk. En rimlig fråga.</p>
-        <h1 id={home ? "home-title" : "gisou-title"}><em>{product.price.amount} kr</em> för den här lilla burken? <span aria-hidden="true">👀</span></h1>
+        <Heading id={home ? "home-title" : "gisou-title"}><em>Vad får du</em> i den här lilla burken? <span aria-hidden="true">👀</span></Heading>
       </div>
       <figure className={styles.visual}>
         <span className={styles.imageLabel}>Läppvård på nära håll</span>
@@ -50,8 +51,8 @@ function CampaignHero({ home = false }: { home?: boolean }) {
   );
 }
 
-export function GisouHomeFeature() {
-  return <div className={`${styles.campaign} ${styles.homeHero}`}><CampaignHero home /></div>;
+export function GisouHomeFeature({embedded=false}:{embedded?:boolean}={}) {
+  return <div className={`${styles.campaign} ${styles.homeHero}`}><CampaignHero home embedded={embedded}/></div>;
 }
 
 /** Schematic instructions, not a rendering of product texture or a result claim. */
@@ -123,7 +124,7 @@ export function GisouCampaignPage() {
       <section aria-labelledby="buy-title" className={`${styles.section} ${styles.shopping}`}>
         <ProductImage />
         <div><p className={styles.eyebrow}>Sugen på en närmare titt?</p><h2 id="buy-title">Gisou Honey Glaze</h2><p>Collagen Therapy Lip Mask<br />{product.variant}</p><p>Annons / Reklam för KICKS</p></div>
-        <div className={styles.shoppingAction}><p className={styles.shoppingPrice}>{product.price.amount} kr</p><MerchantLink placement="gisou-final" /></div>
+        <div className={styles.shoppingAction}><p className={styles.shoppingPrice}>Kontrollera pris</p><MerchantLink placement="gisou-final" /></div>
         <div className="col-span-full"><PriceNote /></div>
       </section>
 

@@ -40,7 +40,7 @@ export function comparisonSchema(page: PartnerComparison, now = Date.now()) {
   const url = siteConfig.url + page.path;
   const products = page.productIds.flatMap((id, index) => {
     const product = getProductRecord(id)!;
-    const offers = [product.offer, ...(product.additionalOffers ?? [])].filter(offer => offer.price && getVerifiedMerchantPrice(offer.price, now)
+    const offers = [product.offer, ...(product.additionalOffers ?? [])].filter(offer => offer.price && getVerifiedMerchantPrice(offer.price, now, { ...offer, productSlug: product.id })
       && offer.availability && Number.isFinite(Date.parse(offer.availabilityCheckedAt)) && Date.parse(offer.availabilityCheckedAt) <= now
       && offer.availability !== "https://schema.org/OutOfStock"
       && (!product.campaignEndsAt || Date.parse(product.campaignEndsAt) > now || Date.parse(offer.price.checkedAt) > Date.parse(product.campaignEndsAt)))

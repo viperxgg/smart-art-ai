@@ -29,7 +29,9 @@ export function proxy(request: NextRequest) {
     });
   }
 
-  return NextResponse.next();
+  const response=NextResponse.next();
+  if(process.env.ELINS_PUBLIC_RELEASE!=="1"&&process.env.ELINS_PRIVATE_PILOT==="1"&&!process.env.VERCEL&&["/","/guider","/guider/usb-c-till-hdmi","/guider/k18-storleksval","/guider/gamingheadset","/mina-val","/fyndjakten","/bevaka-pris","/sok"].includes(pathname))response.headers.set("X-Robots-Tag","noindex, nofollow");
+  return response;
 }
 
 export const config = {

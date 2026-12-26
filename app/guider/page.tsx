@@ -1,3 +1,5 @@
+import {PilotHome} from "./_components/buying-pilot/PilotHome";
+import {pilotExperience,publicRelease} from "@/lib/buying-pilot/private-gates";
 import { jojobaGuide } from "@/lib/jojoba-decision";
 import { dryShampooValueGuide } from "@/lib/dry-shampoo-decision";
 import { straightenerValueGuide, airwrapValueGuide } from "@/lib/hair-tool-value-guides";
@@ -28,7 +30,7 @@ function decisionPreview(guide: DecisionGuide) {
 const guides = [
   {
     href: "/skonhet/gisou-lappmask-vad-far-du",
-    title: "Gisous läppmask – vad får du för 299 kr?",
+    title: "Gisous läppmask – vad får du?",
     description: "15 ml, en liten spatel och två sätt att använda den. Se om den doftsatta läppmasken passar din rutin – eller om ditt läppbalsam räcker.",
   },
   {
@@ -117,6 +119,7 @@ const seasonalGuides = [
 ];
 
 export default function GuidesIndexPage() {
+  if(pilotExperience())return <PilotHome publicMode={publicRelease()} guides={[...guides,...seasonalGuides]}/>;
   return (
     <main
       id="content"
@@ -143,6 +146,7 @@ export default function GuidesIndexPage() {
             Börja med ett behov, läs begränsningarna och se när du kan behålla det du redan har. Varje guide behöver bedömas utifrån sina källor och vad som faktiskt har testats.
           </p>
         </section>
+
 
         <section className="mt-8 grid gap-5 md:grid-cols-2">
           {guides.map((guide) => (

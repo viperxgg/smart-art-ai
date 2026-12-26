@@ -1,3 +1,4 @@
+import {publicRelease} from "@/lib/buying-pilot/private-gates";
 import Link from "next/link";
 import { ArrowLeft, ShieldCheck } from "lucide-react";
 
@@ -34,8 +35,7 @@ export default function CookiesPage() {
           <p className="mt-6 text-lg leading-8 text-ink">
             Elins val försöker hålla webbplatsen lätt, tydlig och fri från
             onödig spårning. Vi använder inte annonseringspixlar och sätter
-            ingen analyscookie förrän du aktivt godkänner det i
-            cookiebannern som visas första gången du besöker sidan.
+            {publicRelease()?"inga nya analyscookies medan Google Analytics är tillfälligt pausat.":"ingen analyscookie förrän du aktivt godkänner det i cookiebannern som visas första gången du besöker sidan."}
           </p>
 
           <div className="mt-8 grid gap-5">
@@ -57,7 +57,7 @@ export default function CookiesPage() {
               <h2 className="editorial-color-kiss font-display text-2xl">
                 Statistik (Google Analytics)
               </h2>
-              <p className="mt-3 leading-7 text-ink-soft">
+              {publicRelease()?<p className="mt-3 leading-7 text-ink-soft">Google Analytics är tillfälligt pausat. Vi laddar inte analysverktyget eller sätter nya analyscookies. Tidigare cookies och samtycke kan finnas kvar i din webbläsare; använd återkallningsknappen nedan för att ta bort dem.</p>:<>              <p className="mt-3 leading-7 text-ink-soft">
                 Om du klickar «Acceptera» i cookiebannern aktiverar vi Google
                 Analytics 4 för att se vilka sidor som faktiskt hjälper besökare
                 hitta rätt produkt. Godkänner du inte, eller stänger bannern
@@ -69,7 +69,8 @@ export default function CookiesPage() {
                 annonsering eller personanpassade annonser. Google Analytics 4
                 lagrar inte IP-adressen. Ditt val sparas i din webbläsare så du
                 inte behöver ta ställning igen vid nästa besök.
-              </p>
+              </p></>}
+
             </article>
 
             <article className="rounded-3xl bg-rose/8 p-5">
@@ -101,7 +102,7 @@ export default function CookiesPage() {
                 Du kan när som helst ändra eller ta tillbaka ditt val. Väljer du
                 «Neka» tas de analyscookies som redan ligger i din webbläsare bort.
               </p>
-              <ConsentSettingsButton className="mt-4 inline-flex min-h-12 items-center justify-center rounded-full border border-rose/45 bg-surface/60 px-6 text-sm font-black text-wine transition hover:-translate-y-0.5 hover:bg-rose/8" />
+              <ConsentSettingsButton analyticsPaused={publicRelease()} className="mt-4 inline-flex min-h-12 items-center justify-center rounded-full border border-rose/45 bg-surface/60 px-6 text-sm font-black text-wine transition hover:-translate-y-0.5 hover:bg-rose/8" />
             </article>
           </div>
         </section>

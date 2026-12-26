@@ -60,7 +60,7 @@ export default function ProductsPage() {
       </nav>
       {groups.map((group, categoryIndex) => <section key={group.id} id={group.id} aria-labelledby={`category-${categoryIndex}`} className="mb-12 scroll-mt-28">
         <h2 id={`category-${categoryIndex}`} className="mb-6 font-display text-3xl font-bold">{group.title}</h2>
-        {group.id === "lyko" ? <p className="mb-6 max-w-3xl text-sm leading-relaxed text-ink-soft">Läppvård, basmakeup, hudvård och två olika steg för håret. Jämför rätt storlek och nyans. Priserna gäller en styck utan eventuella kombinationsrabatter.</p> : null}
+        {group.id === "lyko" ? <p className="mb-6 max-w-3xl text-sm leading-relaxed text-ink-soft">Läppvård, basmakeup, hudvård och två olika steg för håret. Jämför rätt storlek och nyans. Jämför aktuellt styckpris hos butiken; eventuella villkor kan påverka totalpriset.</p> : null}
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {group.products.map((product, index) => {
             const offer = getMerchantOffer(product.id)!; const image = product.images[0];

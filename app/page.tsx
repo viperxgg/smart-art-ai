@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import {pilotExperience,publicRelease} from "@/lib/buying-pilot/private-gates";
+import {PilotHome} from "./guider/_components/buying-pilot/PilotHome";
 
 import { ConsumerHome } from "@/components/ConsumerHome";
 import { defaultOgImage } from "@/lib/metadata";
@@ -34,5 +36,5 @@ export const metadata: Metadata = {
 };
 
 export default function Home() {
-  return <ConsumerHome />;
+  return pilotExperience()? <PilotHome publicMode={publicRelease()}>{publicRelease()?<ConsumerHome embedded/>:null}</PilotHome> : <ConsumerHome />;
 }

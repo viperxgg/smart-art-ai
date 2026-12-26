@@ -1,6 +1,5 @@
 import type { MerchantOffer } from "@/lib/merchant-offers";
 import { getMerchantOffer } from "@/lib/merchant-offers";
-import { getVerifiedMerchantPrice } from "@/lib/merchant-price";
 import { getPartnerOfferImage } from "@/lib/partner-image-assets";
 import { productRecords } from "@/lib/selected-product-records";
 
@@ -59,7 +58,6 @@ export function selectHomeProducts(
       && Number.isFinite(added) && added <= now && end > now
       && product.title.trim() && product.fit.trim() && product.caveat.trim()
       && product.linkLabel.trim() && /^\/(?!\/)/.test(product.href)
-      && product.offer.price && getVerifiedMerchantPrice(product.offer.price, now)
       && getPartnerOfferImage(product.offer.productSlug, product.offer.merchantId);
   };
   const seen = new Set<string>();

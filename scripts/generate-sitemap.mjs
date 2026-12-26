@@ -17,6 +17,7 @@ import { fileURLToPath } from "node:url";
 const ROOT = join(fileURLToPath(new URL(".", import.meta.url)), "..");
 const APP = join(ROOT, "app");
 const FALLBACK_DATE = "2026-06-28";
+const RELEASE_ONLY_ROUTES = new Set(["/guider/usb-c-till-hdmi","/guider/k18-storleksval","/guider/gamingheadset","/mina-val","/bevaka-pris","/fyndjakten"]);
 const HELD_ROUTES = new Set(JSON.parse(readFileSync(join(ROOT, "lib", "partner-comparison-data.json"), "utf8"))
   .filter(page => page.held || page.publicationStatus === "held_no_demand_signal")
   .map(page => page.path));
@@ -64,7 +65,7 @@ function walk(dir, route) {
   } catch {
     hasPage = false;
   }
-  if (hasPage && !HELD_ROUTES.has(route) && isIndexable(pageFile)) {
+  if (hasPage && !RELEASE_ONLY_ROUTES.has(route) && !HELD_ROUTES.has(route) && isIndexable(pageFile)) {
     found.push({ route: route === "" ? "/" : route, file: pageFile });
   }
 

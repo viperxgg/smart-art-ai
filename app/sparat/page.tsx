@@ -1,3 +1,5 @@
+import Link from "next/link";
+import {privatePilot} from "@/lib/buying-pilot/private-gates";
 import type { Metadata } from "next";
 
 import { Breadcrumbs, buildBreadcrumbSchema } from "@/components/Breadcrumbs";
@@ -51,6 +53,7 @@ export default function SavedPage() {
           </p>
         </section>
 
+        {privatePilot()&&<p className="my-5"><Link href="/mina-val" className="underline">Mina val – sparade köpbeslut</Link>. Listorna sparas separat i webbläsaren.</p>}
         <SavedProductsClient />
       </div>
     </main>

@@ -1,0 +1,8 @@
+{
+  "product": {"merchant":"Kjell & Company","article":"65795","ean":"7309860657953","channel":"Elins val (existing verified channel)"},
+  "privateLinkGenerationVerified":true,
+  "sourceManifest":"commercial/kjell-link-private-v001/kjell-65795-private-manifest.json (separate private evidence; raw target deliberately not copied)",
+  "release":{"enabled":false,"liveLink":null,"price":null,"stock":null,"shipping":null,"discount":null},
+  "contract":"Future explicit release only: exact variant and confirmed possible compatibility, approved current source/channel/merchant and fresh permitted data, supervisor release, disclosure and rel=sponsored; no WAIT, STOP, UNKNOWN or error CTA. No raw target in client or source tree. No click performed.",
+  "privateDisplay":"Pris ej verifierat · Köplänk ej tillgänglig"
+}

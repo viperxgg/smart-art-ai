@@ -1,6 +1,7 @@
 "use client";
 
-import { CONSENT_REOPEN_EVENT } from "@/lib/consent";
+import {useState} from "react";
+import { CONSENT_REOPEN_EVENT,writeStoredConsent,clearAnalyticsCookies } from "@/lib/consent";
 
 /**
  * Reopens the cookie banner so a visitor can review, change or withdraw a
@@ -15,7 +16,9 @@ import { CONSENT_REOPEN_EVENT } from "@/lib/consent";
  * so a visitor who opened settings and navigated away had their consent
  * silently reverted to denied. Only an explicit "Neka" or "Acceptera" writes.
  */
-export function ConsentSettingsButton({ className = "" }: { className?: string }) {
+export function ConsentSettingsButton({ className = "",analyticsPaused=false }: { className?: string;analyticsPaused?:boolean }) {
+  const [message,setMessage]=useState("");
+  if(analyticsPaused)return <div><button type="button" className={className} onClick={()=>{writeStoredConsent("denied");clearAnalyticsCookies();setMessage("Samtycke återkallat. Tidigare analyscookies har tagits bort.")}}>Återkalla statistiksamtycke</button><p role="status">{message}</p></div>;
   return (
     <button
       type="button"

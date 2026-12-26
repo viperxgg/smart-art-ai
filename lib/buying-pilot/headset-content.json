@@ -1,0 +1,88 @@
+{
+  "id": "headset",
+  "path": "/guider/gamingheadset",
+  "action": "ADD_NEW_PRIVATE",
+  "status": "PRIVATE_READY",
+  "priority": 3,
+  "title": "Gamingheadset som passar din PC, PS5 eller Xbox",
+  "meta": "Välj plattform, trådlöst eller kabel, mikrofon och budget. Undvik fel version och jämför headset som faktiskt passar din utrustning.",
+  "h1": "Hitta rätt gamingheadset för din utrustning",
+  "lead": "Börja med konsolen, inte priset. Ett headset som är trådlöst på PC eller PS5 fungerar inte nödvändigtvis på Xbox. Här kan du sortera bort fel version innan du jämför budget och mikrofon.",
+  "fit": "Välj en dokumenterad ljudväg för din plattform. Kabel är ofta tillräckligt om du vill prata med laget; en särskilt verifierad trådlös version behövs om sladd inte är ett alternativ.",
+  "wait": "Vänta om du inte kan se exakt modellnummer eller anslutning på produkten. Spara valet och kom tillbaka med totalpriset.",
+  "avoid": "Köp inte en standard Nova 5 till Xbox; använd inte Bluetooth som bevis för kompatibel konsolanslutning.",
+  "alternative": "Har du redan ett 3,5 mm-headset som fungerar med handkontrollen? Prova det först för att avgöra om trådlöst verkligen är värt ett nytt köp.",
+  "sections": [
+    {
+      "heading": "Fyra varianter, fyra beslut",
+      "body": "HyperX Cloud III 727A8AA med kabel: PC, PS5 och Xbox via verifierad anslutning. Logitech G435 981-001050 via USB-A-dongel för PC/PS5, inte verifierad på Xbox. SteelSeries Nova 5 61670 via USB-C-dongel, inte Xbox. Nova 5X 61676 har rätt växelläge för Xbox och separat USB-läge för PC/PS5."
+    },
+    {
+      "heading": "Det som kan ändra ditt val",
+      "body": "Vill du ha en mikrofon nära munnen, välj modellen med dokumenterad bommikrofon. G435 har inbyggd mikrofon. Nova 5/5X växlar mellan Bluetooth och spelljud; de spelar inte båda samtidigt. ChatMix på PS5 är inte verifierad för aktuell Nova-variant; välj inte på det löftet."
+    },
+    {
+      "heading": "Jämför dina riktiga totalpriser",
+      "body": "Lägg bara till pris när du har exakt variant och frakten. Inga aktuella erbjudanden eller eget ljudtest visas."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.hp.com/se-sv/shop/products/accessories/hyperx-cloud-iii-gamingheadset-svart-727a8aa",
+      "role": "manufacturer",
+      "claim": "HyperX 727A8AA exact model",
+      "checked": "2026-12-26",
+      "mode": "local evidence pack verified 26 Dec"
+    },
+    {
+      "url": "https://www.logitechg.com/en-gb/shop/p/g435-wireless-bluetooth-gaming-headset.981-001050",
+      "role": "manufacturer",
+      "claim": "G435 model and platform support",
+      "checked": "2026-12-26",
+      "mode": "local evidence pack verified 26 Dec"
+    },
+    {
+      "url": "https://steelseries.com/sv-se/gaming-headsets/arctis-nova-5?color=black&primaryPlatform=pc",
+      "role": "manufacturer",
+      "claim": "Nova 5 standard variant",
+      "checked": "2026-12-26",
+      "mode": "local evidence pack verified 26 Dec"
+    },
+    {
+      "url": "https://steelseries.com/sv-se/gaming-headsets/arctis-nova-5?primaryPlatform=xbox",
+      "role": "manufacturer",
+      "claim": "Nova 5X variant",
+      "checked": "2026-12-26",
+      "mode": "local evidence pack verified 26 Dec"
+    },
+    {
+      "url": "https://support.steelseries.com/hc/en-us/articles/40037102319629-Nova-5-Connection-Issues-Troubleshooting",
+      "role": "manufacturer",
+      "claim": "Dongle troubleshooting and platform selection",
+      "checked": "2026-12-26",
+      "mode": "local evidence pack verified 26 Dec"
+    }
+  ],
+  "related": [],
+  "offer": {
+    "enabled": false,
+    "url": null,
+    "price_sek": null,
+    "stock": null,
+    "discount": null,
+    "reason": "WAIT_ENTITLEMENT_AND_AUTHORIZED_FRESH_OFFER"
+  },
+  "decisionInputs": [
+    "platform",
+    "wired or wireless",
+    "mic type",
+    "use",
+    "budget",
+    "verified user prices"
+  ],
+  "evidenceIdentity": "Existing v008 headset evidence JSON, merchant identity unresolved; no product ranking based on commission",
+  "demand": {
+    "intent": "Plattformsspecifikt headsetköp; förhindrar fel version",
+    "signal": "Existing Swedish buying decision pilot; no query volume verified."
+  }
+}

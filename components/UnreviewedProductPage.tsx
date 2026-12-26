@@ -19,9 +19,9 @@ export function UnreviewedProductPage({ pick, reviews }: {
       <div className="mx-auto max-w-5xl">
         <Breadcrumbs items={breadcrumbs} />
         <header className="mt-8 max-w-3xl">
-          <p className="text-sm font-bold text-wine">Produktunderlag under granskning</p>
+          <p className="text-sm font-bold text-wine">Inför ditt köp</p>
           <h1 className="mt-4 font-display text-4xl font-bold leading-tight sm:text-5xl">{pick.product.title} – vad behöver du veta före köp?</h1>
-          <p className="mt-5 text-lg leading-relaxed text-ink-soft">Vi har ännu inte ett färdiggranskat underlag för att rekommendera den här produkten. Produktnamnet kommer från vår katalog; exakt variant och aktuellt erbjudande behöver kontrolleras.</p>
+          <p className="mt-5 text-lg leading-relaxed text-ink-soft">Vi kan ännu inte rekommendera just den här modellen. Kontrollera exakt modell och aktuellt erbjudande före köp.</p>
           <p className="mt-4 text-sm leading-relaxed text-ink-soft">Webbplatsen innehåller affiliatelänkar och kan få ersättning vid köp.</p>
           <div className="mt-5"><SaveProductButton productSlug={pick.product.slug} productTitle={pick.product.title} variant="pill" className="inline-flex min-h-11 items-center gap-2 rounded-full border border-line px-4 py-2 font-bold text-wine" /></div>
         </header>
@@ -36,7 +36,7 @@ export function UnreviewedProductPage({ pick, reviews }: {
         </section>
         <section aria-labelledby="evidence-title" className="mt-8 max-w-3xl">
           <h2 id="evidence-title" className="font-display text-2xl font-bold">Vad vet vi inte ännu?</h2>
-          <p className="mt-3 leading-relaxed text-ink-soft">Källor, relevant svensk variant, bildrättigheter och erbjudande behöver granskas. Vi redovisar inget eget testresultat eller redaktionellt betyg utan underlag. Besökarnas eventuella kommentarer nedan är deras erfarenheter och innebär inte att redaktionen har testat produkten.</p>
+          <p className="mt-3 leading-relaxed text-ink-soft">Vi har ännu inte bekräftat den exakta svenska varianten, aktuellt erbjudande, tillräckliga källor eller rättigheterna till en produktbild. Vi redovisar inget eget testresultat eller redaktionellt betyg utan underlag. Besökarnas eventuella kommentarer nedan är deras erfarenheter och innebär inte att redaktionen har testat produkten.</p>
         </section>
         <nav aria-label="Fortsätt jämföra" className="mt-8 flex flex-wrap gap-5 font-bold text-wine">
           <Link href={categoryHref} className="underline underline-offset-4">Utforska {category.toLocaleLowerCase("sv")}</Link>

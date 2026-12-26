@@ -1,0 +1,1 @@
+export function canShowKjellPreview(fields:unknown,result:unknown):boolean;

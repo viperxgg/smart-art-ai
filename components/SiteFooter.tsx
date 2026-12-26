@@ -1,3 +1,4 @@
+import {publicRelease} from "@/lib/buying-pilot/private-gates";
 import Link from "next/link";
 
 import { ConsentSettingsButton } from "@/components/ConsentSettingsButton";
@@ -20,7 +21,7 @@ export function SiteFooter() {
               Elins val innehåller redaktionella produkturval och reklamlänkar
               till Amazon och andra anslutna butiker. Recensioner från besökare modereras innan de
               publiceras. Vi använder inte annonseringspixlar, och sätter
-              ingen analyscookie förrän du godkänner det i cookiebannern.
+              {publicRelease()?"inga nya analyscookies medan Google Analytics är pausat.":"ingen analyscookie förrän du godkänner det i cookiebannern."}
             </p>
             <p className="mt-3 max-w-3xl leading-7 text-ink-soft">
               Elins val är en deltagare i Amazon Associates-programmet. Som
@@ -81,7 +82,7 @@ export function SiteFooter() {
             >
               Cookies
             </Link>
-            <ConsentSettingsButton className="link-underline w-fit text-left font-bold text-ink-soft transition hover:text-wine" />
+            <ConsentSettingsButton analyticsPaused={publicRelease()} className="link-underline w-fit text-left font-bold text-ink-soft transition hover:text-wine" />
             <a
               href={`mailto:${siteConfig.email}`}
               className="link-underline w-fit font-bold text-ink-soft transition hover:text-wine"

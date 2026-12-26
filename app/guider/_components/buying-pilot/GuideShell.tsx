@@ -1,0 +1,12 @@
+import Link from "next/link";
+import {Breadcrumbs} from "@/components/Breadcrumbs";
+import type {ReactNode} from "react";
+import styles from "../../usb-c-till-hdmi/pilot.module.css";
+type Copy={path:string;h1:string;lead:string;fit:string;wait:string;avoid:string;alternative:string;sections:{heading:string;body:string}[];sources:{url:string;role:string;claim:string;checked:string}[]};
+export function GuideShell({copy,children,evidence,publicMode=false}:{copy:Copy;children:ReactNode;evidence?:ReactNode;publicMode?:boolean}){
+return <main id="content" tabIndex={-1} className={styles.main}><article className={styles.wrap}><Breadcrumbs items={[{name:"Hem",href:"/"},{name:"Guider",href:"/guider"},{name:copy.h1,href:copy.path}]}/><header className={styles.hero}><p className={styles.kicker}>Elins val / Köpbeslut{publicMode?"":" · Privat förhandsvisning"}</p><h1>{copy.h1}</h1><p>{copy.lead}</p><a href="#beslut">Kontrollera ditt val ↓</a></header>{children}
+<section className={styles.section}><h2>Före köp</h2><p>{copy.fit}</p><p>{copy.wait}</p><p>{copy.avoid}</p><p>{copy.alternative}</p><div className={styles.offer}><strong>Pris ej verifierat</strong><span>Köplänk ej tillgänglig</span><p>Inga aktuella butikserbjudanden eller lageruppgifter visas. Inga annonslänkar här.</p></div></section>
+{copy.sections.map(s=><section className={styles.section} key={s.heading}><h2>{s.heading}</h2><p>{s.body}</p></section>)}
+<section className={styles.section}><h2>Källor och begränsningar</h2><p>Källfakta granskade 26 december 2026. Vi har inte själva testat produkterna. Källorna är vanliga referenser, inte annonslänkar.</p>{evidence??<ul>{copy.sources.map(s=><li key={s.url}><a href={s.url} rel="noreferrer">{s.url.includes("k18hair")?"K18: "+(s.url.includes("15ml")?"15 ml":s.url.includes("50-ml")?"50 ml":"användningsanvisningar"):s.url.includes("15-ml")?"KICKS: 15 ml":"KICKS: 50 ml"}</a><p>{s.role==="retailer"?"Tidigare verifierad artikelidentitet, inte ett aktuellt erbjudande.":"Tillverkarens storlek och användningsuppgifter."}</p></li>)}</ul>}</section>
+<nav aria-label="Fler guider" className={styles.section}><Link href="/guider">Tillbaka till alla guider</Link></nav></article></main>
+}

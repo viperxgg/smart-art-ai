@@ -1,3 +1,4 @@
+import {publicRelease} from "@/lib/buying-pilot/private-gates";
 import Link from "next/link";
 import { ArrowLeft, ShieldCheck } from "lucide-react";
 
@@ -118,7 +119,7 @@ export default function PrivacyPolicyPage() {
                 tredjepartstjänsten som kan sätta en cookie utan ditt
                 godkännande.
               </p>
-              <p className="mt-3 leading-7 text-[#6f5a64]">
+              {publicRelease()?<p className="mt-3 leading-7 text-[#6f5a64]">Google Analytics är tillfälligt pausat och sökfrågor skickas inte till det verktyget. Webbservern kan behandla förfrågningar för att leverera sökresultat och skydda tjänsten. Skriv inte känsliga personuppgifter i sökfältet. Dina sparade köpbeslut stannar i webbläsaren. Tidigare statistiksamtycke kan återkallas på <Link href="/cookies" className="font-black text-wine underline">cookiesidan</Link>.</p>:              <p className="mt-3 leading-7 text-[#6f5a64]">
                 Utöver det använder vi Google Analytics 4 för statistik, men
                 bara om du godkänner det i cookiebannern som visas vid ditt
                 första besök. Väljer du «Neka» sätts ingen analyscookie och
@@ -130,7 +131,7 @@ export default function PrivacyPolicyPage() {
                   cookiesidan
                 </Link>
                 .
-              </p>
+              </p>}
               <p className="mt-3 leading-7 text-[#6f5a64]">
                 Vid recensioner kan IP-adressen behandlas tillfälligt för att
                 skapa en hash som används för rate limiting. Vi sparar inte

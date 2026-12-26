@@ -6,13 +6,13 @@ export const gisouCampaign = {
   path: "/skonhet/gisou-lappmask-vad-far-du",
   name: "Gisou Honey Glaze Collagen Therapy Lip Mask",
   variant: "Original · Honey Buttercream · 15 ml",
-  heading: "299 kr för den här lilla burken?",
+  heading: "Vad får du i den här lilla burken?",
   targetQuery: "gisou läppmask vad får man",
   shareImage: {
-    src: "/og/gisou-lappmask.jpg",
-    width: 1200,
-    height: 630,
-    alt: "299 kr för den här lilla burken? Gisou Honey Glaze Original 15 ml med spatel – Elins val",
+    src: "/images/products/gisou-honey-glaze-lip-mask-15ml.avif",
+    width: 890,
+    height: 890,
+    alt: "Vad får du i den här lilla burken? Gisou Honey Glaze Original 15 ml med spatel – Elins val",
   },
   price: {
     amount: 299,
@@ -31,8 +31,8 @@ export const gisouCampaign = {
   manufacturer: "https://gisou.com/products/honey-glaze-collagen-therapy-lip-mask",
   faqs: [
     {
-      question: "Vad får jag för 299 kr?",
-      answer: "Du får 15 ml Gisou Honey Glaze Collagen Therapy Lip Mask i doften Honey Buttercream och en liten spatel. Priset kontrollerades hos KICKS den 7 oktober 2026. Butikens pris vid köpet gäller.",
+      question: "Vad ingår i burken?",
+      answer: "Du får 15 ml Gisou Honey Glaze Collagen Therapy Lip Mask i doften Honey Buttercream och en liten spatel. Aktuellt pris är inte verifierat. Kontrollera priset hos KICKS.",
     },
     {
       question: "Behöver läppmasken bara användas på natten?",

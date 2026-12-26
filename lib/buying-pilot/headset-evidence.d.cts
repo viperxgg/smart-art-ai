@@ -1,0 +1,1 @@
+declare const pack:{date:string;products:{id:string;model:string;sku:string;platforms:string[];connection:string;microphone:boolean;boom:boolean;verified:boolean;weightGrams?:number;sources:{url:string;fact:string}[];limitations:string[]}[]};export=pack;

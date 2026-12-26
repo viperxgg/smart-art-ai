@@ -1,4 +1,7 @@
 import type { Metadata } from "next";
+import {pilotExperience,publicRelease} from "@/lib/buying-pilot/private-gates";
+import {PilotLegacySearch} from "./PilotLegacySearch";
+import styles from "../guider/_components/buying-pilot/home.module.css";
 import { Suspense } from "react";
 
 import { Breadcrumbs, buildBreadcrumbSchema } from "@/components/Breadcrumbs";
@@ -28,6 +31,7 @@ const breadcrumbItems = [
 const breadcrumbSchema = buildBreadcrumbSchema(breadcrumbItems);
 
 export default function SearchPage() {
+  if(pilotExperience())return <main id="content" className={styles.landing} tabIndex={-1}><article className={styles.secondary}><h1>Sök bland alla guider</h1><p>Hitta befintliga köpguider, produkter och kategorier.</p><Suspense fallback={<p>Söker bland guider…</p>}><PilotLegacySearch publicMode={publicRelease()}/></Suspense></article></main>;
   return (
     <main
       id="content"

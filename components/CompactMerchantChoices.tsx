@@ -13,9 +13,9 @@ export function CompactMerchantChoices({ productIds, now }: { productIds: readon
       {productIds.length > 1 ? <p className="text-xs font-semibold">{record.shortName ?? record.name}{ml ? ` · ${ml} ml` : ""}</p> : null}
       <div className="grid grid-cols-2 gap-2">{getMerchantOffers(id).map(offer => {
         const state = getMerchantOfferPresentation(offer, now);
-        const price = offer.price && getVerifiedMerchantPrice(offer.price, now);
+        const price = offer.price && getVerifiedMerchantPrice(offer.price, now, offer);
         return <div className="min-w-0 text-xs" key={offer.merchantId}>
-          <p className="mt-1">{state.outOfStock ? "Slut vid kontroll" : price ? `${price.amount.toLocaleString("sv-SE")} kr` : "Kontrollera pris"} · {offer.availabilityCheckedAt.slice(0, 10)}</p>
+          <p className="mt-1">{state.outOfStock ? "Slut vid kontroll" : price ? `${price.amount.toLocaleString("sv-SE")} kr` : "Kontrollera pris"}{price || state.outOfStock ? ` · ${offer.availabilityCheckedAt.slice(0, 10)}` : ""}</p>
           {!state.outOfStock && price && ml ? <p>{(price.amount / ml).toLocaleString("sv-SE", { maximumFractionDigits: 2 })} kr/ml</p> : null}
           <MerchantAction compact href={offer.href} merchant={offer.merchantId} product={id} placement="selected-product-offer" label={state.ctaLabel} direct={offer.linkKind === "direct"} disclosure={`Annons / Reklam för ${offer.merchantName}`} />
           {productIds.length === 1 && offer.priceUnavailableReason ? <p className="mt-1 leading-relaxed">{offer.priceUnavailableReason}</p> : null}

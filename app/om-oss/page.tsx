@@ -215,9 +215,7 @@ export default function AboutPage() {
             faktiskt gör, hur den skiljer sig från de närmaste alternativen,
             vilken prisnivå den ligger på och vad köpare återkommer till i
             både beröm och kritik. För verifierade partnererbjudanden visar vi
-            senast kontrollerat pris med datum. Vi granskar priser veckovis på
-            måndagar; om en kontroll misslyckas behåller vi det tidigare priset
-            och dess ursprungliga datum. Butikens pris vid köpet gäller.
+            endast aktuella och verifierade priser för rätt variant, med datum. Om en ny kontroll saknas eller är för gammal visas inget numeriskt pris. Butikens pris vid köpet gäller.
             Amazon-länkar visas utan ett manuellt inskrivet pris.
           </p>
           <div className="mt-6 grid gap-4 md:grid-cols-3">

@@ -22,7 +22,7 @@ export function SelectedProductPage({ product, sizeNotice, primaryAction }: { pr
   const amazon = getAmazonOffer(product.id);
   const directLink = offer.linkKind === "direct";
   const merchants = getMerchantOffers(product.id).filter(item => item.linkKind !== "direct").map(item => item.merchantName).join(" och ");
-  const { now, campaignActive } = getSelectedOfferState(product);
+  const { now } = getSelectedOfferState(product);
   const offerPresentation = getMerchantOfferPresentation(offer, now);
   const tradeoffs = getProductTradeoffs(product);
   return <main id="content" tabIndex={-1} className="bg-bg text-ink">
@@ -106,8 +106,6 @@ export function SelectedProductPage({ product, sizeNotice, primaryAction }: { pr
           <h3 className="mt-6 text-lg font-bold">{offer.merchantName}</h3>
           <p className="mt-2 text-xs leading-relaxed text-ink-soft">{offer.variant} · Artikel {product.merchantItemId}</p>
           <MerchantOfferStatus offer={offer} now={now} />
-          {!offerPresentation.outOfStock && offer.priceNote ? <p className="mt-3 text-xs leading-relaxed text-ink-soft">{offer.priceNote}</p> : null}
-          {!offerPresentation.outOfStock && product.campaignEndsAt && campaignActive ? <p className="mt-3 text-xs leading-relaxed text-ink-soft">Kontrollerad kampanj till och med {new Intl.DateTimeFormat("sv-SE", { dateStyle: "long", timeZone: "Europe/Stockholm" }).format(new Date(product.campaignEndsAt))}. Priset kan ändras.</p> : null}
           <a href={offer.href} rel={directLink ? "nofollow noopener" : "sponsored nofollow noopener"} data-merchant={offer.merchantId} data-product={offer.productSlug} data-placement="selected-product-offer" className={`${buttonClass} mt-5 w-full`}>{offerPresentation.ctaLabel}<ArrowUpRight size={18} aria-hidden="true" /></a>
           <p className="mt-2 text-xs text-ink-soft">{directLink ? "Butikslänk" : `Annons / Reklam för ${offer.merchantName}`}</p>
           {amazon ? <div className="mt-6 border-t border-line pt-6" data-amazon-offer={amazon.asin}>
