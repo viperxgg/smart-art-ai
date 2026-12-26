@@ -3,10 +3,13 @@ import {products,getProductPageHref,productCategories} from "@/lib/products";
 import {waveGuides} from "@/lib/wave-content";
 import partnerData from "@/lib/partner-comparison-data.json";
 import {sitemapEntries} from "@/lib/sitemap-entries";
+import {newGuidesPublicRelease,newGuidePaths} from "./private-gates";
+import {newGuideLinks} from "./new-guides";
 type Entry={href:string;title:string;kind:"Guide"|"Produkt"|"Kategori";keywords:string;rank:number};
 const normalize=(value:string)=>value.toLocaleLowerCase("sv-SE").normalize("NFD").replace(/\p{M}/gu,"").replace(/[^\p{L}\p{N}\s]/gu," ").replace(/\s+/g," ").trim();
 const termsToSkip=new Set(["en","ett","den","det","de","och","eller","för","for","till","med","av","vad","vill","jag","köpa","kopa","bäst","bast","vilken","vilket","hur","om","på","pa"]);
 const published=new Set(sitemapEntries.map(x=>x.path));
+if(newGuidesPublicRelease())for(const p of newGuidePaths)published.add(p);
 const catalog=new Map<string,Entry>();
 const categoryNames:Record<string,string>={skonhet:"Skönhet",halsa:"Hälsa",traning:"Träning",resa:"Resa"};
 const incomplete=new Set(["/guider/julklapp-till-henne","/guider/julklappar-budget-mellan-premium"]);
@@ -38,6 +41,8 @@ const explicit=[
 ] as const;
 for(const [href,title,words] of explicit)add(href,title,"Guide",words,10);
 for(const c of productCategories){const name=categoryNames[c.slug];if(name)add(c.slug==="resa"?"/sommar/resa":"/"+c.slug,name,"Kategori",name,6);}
+const decisionKeywords:Record<string,string>={"/guider/minneskort-nintendo-switch-2":"nintendo switch 2 minneskort microsd express lagring","/guider/nyckelfinnare-iphone-android":"airtag smarttag2 nyckelfinnare iphone android galaxy find hub bluetooth","/guider/ysl-libre-refill":"ysl yves saint laurent libre parfym refill intense påfyllning eau de parfum","/guider/maria-nila-colour-refresh-fargval":"maria nila colour color refresh färgbomb färginpackning cacao cool cream hårfärg","/guider/mesh-wifi-hemma":"mesh wifi router accesspunkt nätverk täckning deco x50","/guider/ps5-ssd-kompatibilitet":"ps5 playstation 5 ssd m2 lagring minne heatsink","/guider/bluetooth-horlurar-till-tv":"bluetooth hörlurar tv optisk aux rca sändare"};
+if(newGuidesPublicRelease())for(const g of newGuideLinks)add(g.href,g.title,"Guide",g.description+" "+(decisionKeywords[g.href]??""),9);
 export function searchLegacy(raw:unknown){
  if(typeof raw!=="string"||raw.length>300||/[<>\u0000-\u001f]/.test(raw))return{state:"invalid",results:[],total:0};
  const q=normalize(raw);if(!q)return{state:"empty",results:[],total:0};

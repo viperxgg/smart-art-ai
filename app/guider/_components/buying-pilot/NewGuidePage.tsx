@@ -20,7 +20,7 @@ function ContentBlock({b}:{b:Block}){
  return null;
 }
 export function NewGuidePage({copy,publicMode}:{copy:NewGuide;publicMode:boolean}){
- const related=copy.slug==="ps5-ssd-kompatibilitet"?{href:"/guider/gamingheadset",title:"Gamingheadset som passar din konsol"}:copy.slug==="bluetooth-horlurar-till-tv"?{href:"/halsa/bluetooth-hogtalare",title:"Bluetooth-högtalare: vad behöver du?"}:null;
+ const related=copy.related??(copy.slug==="ps5-ssd-kompatibilitet"?{href:"/guider/gamingheadset",title:"Gamingheadset som passar din konsol"}:copy.slug==="bluetooth-horlurar-till-tv"?{href:"/halsa/bluetooth-hogtalare",title:"Bluetooth-högtalare: vad behöver du?"}:null);
  return <main id="content" tabIndex={-1} className={styles.main}><article className={styles.wrap}><Breadcrumbs items={[{name:"Hem",href:"/"},{name:"Guider",href:"/guider"},{name:copy.h1,href:copy.path}]}/><header className={styles.hero}><p className={styles.kicker}>Köpbeslut{publicMode?"":" · Privat förhandsvisning"}</p><h1>{copy.h1}</h1><p className={own.answer}><strong>Kort svar:</strong> {copy.lead}</p><a href="#beslut">Kontrollera ditt val ↓</a></header>
  <NewGuideChoice rows={copy.decisions}/><section className={styles.section}>{copy.blocks.map((b,i)=><Fragment key={i}><ContentBlock b={b}/></Fragment>)}</section>
  <nav aria-label="Fler guider" className={styles.section}><Link href="/guider">Tillbaka till alla guider</Link>{related&&<p><Link href={related.href}>{related.title}</Link></p>}</nav></article></main>;

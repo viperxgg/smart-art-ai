@@ -6,6 +6,6 @@ export const publicGuidePaths=["/guider/usb-c-till-hdmi","/guider/k18-storleksva
 export const guideEnabled=(p:string)=>privatePilot()||(publicRelease()&&(publicGuidePaths as readonly string[]).includes(p));
 
 // Release of reviewed new guides uses the established public-release flag.
-export const newGuidePaths=["/guider/mesh-wifi-hemma","/guider/ps5-ssd-kompatibilitet","/guider/bluetooth-horlurar-till-tv"] as const;
+export const newGuidePaths=["/guider/mesh-wifi-hemma","/guider/ps5-ssd-kompatibilitet","/guider/bluetooth-horlurar-till-tv","/guider/minneskort-nintendo-switch-2","/guider/nyckelfinnare-iphone-android","/guider/ysl-libre-refill","/guider/maria-nila-colour-refresh-fargval"] as const;
 export const newGuidesPublicRelease=()=>publicRelease();
 export const newGuidesEnabled=()=>privatePilot()||newGuidesPublicRelease();

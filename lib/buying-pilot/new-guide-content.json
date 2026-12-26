@@ -445,5 +445,594 @@
         "TV-inställningar och sändarens parkopplingsstöd måste bära behovet."
       ]
     ]
+  },
+  {
+    "path": "/guider/minneskort-nintendo-switch-2",
+    "slug": "minneskort-nintendo-switch-2",
+    "title": "Minneskort till Nintendo Switch 2 – välj microSD Express",
+    "meta": "Fungerar det gamla microSD-kortet? Se kraven för Switch 2, välj rätt kapacitet och frigör utrymme innan du köper nytt.",
+    "h1": "Vilket minneskort passar Nintendo Switch 2 – kan du återanvända det gamla?",
+    "lead": "Nintendo Switch 2 behöver microSD Express för extra spellagring, upp till 2 TB. Ett snabbt vanligt microSDXC-kort räcker inte. Äger du redan ett Express-kort kan du kontrollera märkningen, kapaciteten och konsolens systemuppdatering före köp. Om du bara behöver plats för ett spel kan det vara enklare att frigöra intern lagring.",
+    "blocks": [
+      {
+        "kind": "h2",
+        "text": "Kontrollera först vilken Switch du har"
+      },
+      {
+        "kind": "p",
+        "text": "Den första Nintendo Switch, inklusive dess äldre modeller, kan använda vanliga kompatibla microSD-kort. Nintendo uppger att microSD Express också fungerar på den ursprungliga Switch, men då med hastighet motsvarande vanlig microSD. Betala alltså inte för Express bara för snabbare tillgång i den äldre konsolen. Switch 2 har ett annat krav: kortet måste följa microSD Express-standarden. Kontrollera ordet Express på förpackningen och i databladet. Märkning som U3, A2 eller höga MB/s-värden visar inte ensam att kortet är Express."
+      },
+      {
+        "kind": "p",
+        "text": "Nintendo kräver en systemuppdatering via internet första gången du använder ett microSD Express-kort i Switch 2. Ett äldre vanligt microSD-kort kan användas för att importera bilder och videor från den första Switch till Switch 2:s interna lagring, men inte för normal spellagring där."
+      },
+      {
+        "kind": "h2",
+        "text": "När lönar det sig att köpa mer utrymme?"
+      },
+      {
+        "kind": "p",
+        "text": "Öppna konsolens inställningar för datahantering. Skriv upp ledigt utrymme och storleken på de spel du vill ha installerade samtidigt. Nintendo anger 256 GB intern lagring för Switch 2, varav en del är reserverad. Om du kan ta bort ett spel du inte längre spelar, gör det först. Kontrollera att du väljer bort programvaran, inte sparade speldata. Säkerhetskopiera egna bilder och videor du vill behålla."
+      },
+      {
+        "kind": "p",
+        "text": "Sparade speldata ligger i konsolens interna minne och kan inte flyttas till kortet. Ett större kort är alltså ingen lösning på brist på intern plats för sparfiler. Nintendo har särskilda instruktioner för systemöverföring. Vid en lokal överföring kan vissa sparfiler raderas från den gamla konsolen när de flyttas; en serveröverföring återställer den gamla konsolen till fabriksinställningar. Har du båda konsolerna, följ den lokala överföringsguiden och återställ eller sälj inte den gamla innan du har kontrollerat att dina data finns på den nya. Molnbackup genom Save Data Cloud kräver ett Nintendo Switch Online-medlemskap och stöds inte för alla spel."
+      },
+      {
+        "kind": "h2",
+        "text": "Ditt beslut"
+      },
+      {
+        "kind": "table",
+        "headers": [
+          "Din situation",
+          "Beslut",
+          "Kontroll före köp"
+        ],
+        "rows": [
+          [
+            "Du har en äldre Nintendo Switch och ett fungerande microSD-kort",
+            "Behåll kortet",
+            "Kontrollera konsolmodell och tillräcklig ledig plats."
+          ],
+          [
+            "Switch 2 och vanligt microSD/microSDXC utan Express",
+            "Köp inte ett sådant kort för spellagring",
+            "Bekräfta Express-standarden."
+          ],
+          [
+            "Switch 2 och redan ett microSD Express-kort upp till 2 TB",
+            "Prova befintligt kort först",
+            "Säkra egna filer och följ konsolens instruktioner; uppdatering krävs första gången."
+          ],
+          [
+            "Behöver plats för ett enstaka nytt spel",
+            "Prova frigöra plats",
+            "Kontrollera vilka färdigspelade program som kan tas bort."
+          ],
+          [
+            "Switch 2 och flera spel du vill ha installerade samtidigt",
+            "Ett kompatibelt microSD Express kan passa",
+            "Beräkna extra lagringsbehov; välj kapacitet efter behov."
+          ],
+          [
+            "Kortets standard eller konsolmodell okänd",
+            "Vänta",
+            "Läs exakt modellkod och produktblad före köp."
+          ],
+          [
+            "Switch 2 och kort på mer än 2 TB",
+            "Avstå från det kortet",
+            "Välj ett verifierat microSD Express-kort inom den dokumenterade gränsen."
+          ]
+        ]
+      },
+      {
+        "kind": "h2",
+        "text": "Ett konkret exempel, inte en topplista"
+      },
+      {
+        "kind": "p",
+        "text": "SanDisk microSD Express 256 GB har tillverkarens modellkod SDSQXFN-256G-GN4NN och uppfyller den angivna kortstandarden. SanDisk dokumenterar även andra kapaciteter. Kjell beskriver sin artikel 13022 som just SanDisk microSD Express 256 GB. Butikens publika produkttext bekräftar namn, standard och kapacitet men den tillgängliga texten visar inte en fullständig MPN/GTIN-matchning; kontrollera etiketten före köp. Blanda inte ihop med SanDisk Extreme eller Extreme PLUS utan Express. Vi visar inga aktuella erbjudanden eller uppgifter om lagertillgång. Tillverkarens laboratoriehastigheter ska inte läsas som uppmätta spelhastigheter i din konsol."
+      },
+      {
+        "kind": "p",
+        "text": "**Mitt köpbeslut:** Konsol [Switch/Switch 2/okänd]. Ledigt utrymme [GB]. Spel jag vill behålla [egen uppskattning i GB]. Kortets märkning [Express/vanligt/okänd]. Beslut [behåll kortet/frigör plats/Express-kandidat/vänta]."
+      },
+      {
+        "kind": "h2",
+        "text": "Källor och transparens"
+      },
+      {
+        "kind": "ul",
+        "items": [
+          "[Nintendo, kortkompatibilitet](https://www.nintendo.com/en-gb/Support/Nintendo-Switch-2/microSD-Card-and-microSD-Express-Card-Compatibility-2797377.html), kontrollerad 26 dec 2026; Express, 2 TB, uppdatering, äldre Switch och import.",
+          "[Nintendo, microSD Express FAQ](https://www.nintendo.com/en-gb/Support/Nintendo-Switch-2/microSD-Express-Card-FAQ-2843737.html), kontrollerad 26 dec 2026; lagringstyper och sparfiler.",
+          "[Nintendo, datahantering Switch 2](https://www.nintendo.com/en-gb/Support/Nintendo-Switch-2/Nintendo-Switch-2-Data-Management-FAQ-2842540.html), kontrollerad 26 dec 2026; intern lagring och borttagning.",
+          "[Nintendo, systemöverföring](https://www.nintendo.com/en-gb/Support/Nintendo-Switch-2/System-Transfers-to-Nintendo-Switch-2-2812486.html), kontrollerad 26 dec 2026; data kan raderas från källkonsolen och serveröverföring återställer konsolen.",
+          "[Nintendo, säkerhetskopiering av sparfiler](https://www.nintendo.com/en-gb/Support/Troubleshooting/How-to-Back-Up-Save-Data-on-Nintendo-Switch-2-and-Nintendo-Switch-1434307.html), kontrollerad 26 dec 2026; begränsningar.",
+          "[SanDisk, 256 GB modellkod](https://www.sandisk.com/en-se/products/memory-cards/microsd-cards/sandisk-microsd-express-memory-card?sku=SDSQXFN-256G-GN4NN), kontrollerad 26 dec 2026; exakt kapacitet och tillverkarmodell.",
+          "[Kjell, artikel 13022](https://www.kjell.com/se/produkter/ljud-bild/foto-video/minneskort/sandisk-microsd-express-256-gb-p13022), kontrollerad 26 dec 2026; äldre publik produktsida för produktidentitet, inte dagens lager eller pris."
+        ]
+      },
+      {
+        "kind": "p",
+        "text": "Vi jämför publicerade krav och tekniska uppgifter, inte egna prestandatester. Inga annonslänkar eller prisuppgifter i guiden."
+      }
+    ],
+    "decisions": [
+      [
+        "Du har en äldre Nintendo Switch och ett fungerande microSD-kort",
+        "Behåll kortet",
+        "Kontrollera konsolmodell och tillräcklig ledig plats."
+      ],
+      [
+        "Switch 2 och vanligt microSD/microSDXC utan Express",
+        "Köp inte ett sådant kort för spellagring",
+        "Bekräfta Express-standarden."
+      ],
+      [
+        "Switch 2 och redan ett microSD Express-kort upp till 2 TB",
+        "Prova befintligt kort först",
+        "Säkra egna filer och följ konsolens instruktioner; uppdatering krävs första gången."
+      ],
+      [
+        "Behöver plats för ett enstaka nytt spel",
+        "Prova frigöra plats",
+        "Kontrollera vilka färdigspelade program som kan tas bort."
+      ],
+      [
+        "Switch 2 och flera spel du vill ha installerade samtidigt",
+        "Ett kompatibelt microSD Express kan passa",
+        "Beräkna extra lagringsbehov; välj kapacitet efter behov."
+      ],
+      [
+        "Kortets standard eller konsolmodell okänd",
+        "Vänta",
+        "Läs exakt modellkod och produktblad före köp."
+      ],
+      [
+        "Switch 2 och kort på mer än 2 TB",
+        "Avstå från det kortet",
+        "Välj ett verifierat microSD Express-kort inom den dokumenterade gränsen."
+      ]
+    ],
+    "related": {
+      "href": "/guider/ps5-ssd-kompatibilitet",
+      "title": "Lagras spel på PS5? Kontrollera SSD-kraven separat."
+    }
+  },
+  {
+    "path": "/guider/nyckelfinnare-iphone-android",
+    "slug": "nyckelfinnare-iphone-android",
+    "title": "AirTag eller SmartTag2? Kontrollera mobilen före köp",
+    "meta": "Välj nyckelfinnare för dina egna saker utifrån telefonens modell och system. Se när du bör behålla den du har eller avstå.",
+    "h1": "Vilken nyckelfinnare fungerar med din iPhone eller Android?",
+    "lead": "Välj inte nyckelfinnare enbart efter utseende eller Bluetooth. Apple AirTag och Samsung Galaxy SmartTag2 har olika systemkrav. AirTag hör till Apples Hitta-system och SmartTag2 kräver kompatibla Galaxy-enheter. Kontrollera din exakta telefon, systemversion och önskade funktion. Andra Android-mobiler kan behöva ett separat tillbehör som uttryckligen stöder Googles Find Hub.",
+    "blocks": [
+      {
+        "kind": "h2",
+        "text": "Välj efter mobilen, inte efter etiketten"
+      },
+      {
+        "kind": "p",
+        "text": "När ett par nycklar försvinner hemma kan ljud från en kompatibel tagg hjälpa. Men om du har taggen i handen och mobilen inte kan använda den avsedda appen är det fel köp. För AirTag andra generationen anger Apples tekniska specifikation ett Apple-konto och kompatibel iPhone med iOS 26.2.1 eller senare (iPad med iPadOS 26.1 eller senare). Den äldre AirTag-generationen har enligt Apple stöd för iOS 14.5 eller senare och iPadOS 14.5 eller senare. Kontrollera att din enhet fortfarande stöds och att aktuell systemprogramvara kan installeras."
+      },
+      {
+        "kind": "p",
+        "text": "Galaxy SmartTag2 kräver en kompatibel Samsung Galaxy-enhet med Android 9 eller senare, Samsung-konto och registrering i SmartThings Find. Alla Android-mobiler är alltså inte kompatibla med just denna produkt. Googles Find Hub kan användas för kompatibla nyckelfinnare på Android; det är inte ett bevis för att SmartTag2 kan registreras i Googles nätverk."
+      },
+      {
+        "kind": "h2",
+        "text": "Ett tydligt köpbeslut"
+      },
+      {
+        "kind": "table",
+        "headers": [
+          "Din situation",
+          "Beslut",
+          "Kontroll före köp"
+        ],
+        "rows": [
+          [
+            "Du har redan en fungerande nyckelfinnare och är nöjd",
+            "Köp inget",
+            "Kontrollera batteri och att appen fungerar."
+          ],
+          [
+            "iPhone som uppfyller systemkraven för AirTag 2",
+            "AirTag 2 kan vara en kandidat",
+            "Kontrollera aktuell iOS-version och den särskilda funktion du behöver."
+          ],
+          [
+            "Äldre iPhone som inte stöder aktuella krav för AirTag 2",
+            "Vänta eller behåll befintlig tagg",
+            "Kontrollera eventuell uppdatering eller den äldre generationens specifikation."
+          ],
+          [
+            "Kompatibel Galaxy med Android 9 eller senare och Samsung-konto",
+            "Galaxy SmartTag2 kan vara en kandidat",
+            "Kontrollera exakt enhetsmodell och stöd i SmartThings Find."
+          ],
+          [
+            "Annan Android-mobil",
+            "Köp inte SmartTag2 bara för att mobilen har Android",
+            "Sök dokumenterat stöd för aktuell Find Hub-kompatibel nyckelfinnare."
+          ],
+          [
+            "Du vill ha garanterad position i realtid eller spåra någon annan",
+            "Avstå",
+            "Produkterna avser egna borttappade föremål; använd dem inte för personspårning."
+          ],
+          [
+            "Systemversion eller modell är okänd",
+            "Vänta",
+            "Hitta modellkoden i telefonens inställningar."
+          ]
+        ]
+      },
+      {
+        "kind": "h2",
+        "text": "Två konkreta generationer"
+      },
+      {
+        "kind": "p",
+        "text": "Apple AirTag andra generationen, 1-pack (Kjell artikel 88928, modellnr MFE94DN/A), introducerades 2026. Apple dokumenterar Bluetooth, ett UWB-chip, högtalare och utbytbart CR2032-batteri. Förbättrad precisionssökning stöds enligt Apple på iPhone Air eller iPhone 15 och senare, med undantag för iPhone 16e; tillgängligheten är även regionalt beroende. Att taggen kan registreras innebär alltså inte att varje precisionsfunktion finns på din telefon. Har du redan en fungerande AirTag behöver en ny generation inte vara motiverad; jämför den funktion du faktiskt saknar."
+      },
+      {
+        "kind": "p",
+        "text": "Samsung Galaxy SmartTag2, svart (tillverkarens EI-T5600BBEGEU), har Bluetooth och UWB-funktioner för kompatibla Galaxy-enheter. Samsungs Compass View kräver en Galaxy-mobil med Android 11 eller senare och UWB. Tillgängligheten kan variera med systemversion, mobilmodell och land. Kjell beskriver artikel 24792 som svart SmartTag2 i 1-pack, men den lästa publika texten visar inte full MPN/GTIN; bekräfta modellkoden på etiketten. Vi har inte själva testat någon av produkternas räckvidd eller funktion."
+      },
+      {
+        "kind": "h2",
+        "text": "Vad en tagg inte kan lova"
+      },
+      {
+        "kind": "p",
+        "text": "För egna borttappade föremål använder taggarna kompatibla enheter och respektive nätverk för att hjälpa dig hitta saker. Detta är inte samma sak som en garanterad positionsuppdatering i realtid, ett stöldskydd eller en säkerhetsutrustning. Appar, tillgång till kompatibla enheter och nätverksförhållanden kan påverka resultatet. Använd aldrig en tagg för att följa en annan person eller något som du inte har tillåtelse att spåra. Apple och andra system har skydd mot oönskad spårning; respektera varningar och integritet."
+      },
+      {
+        "kind": "p",
+        "text": "**Mitt köpbeslut:** Telefonmodell [kod]. Systemversion [version]. Befintlig tagg [fungerar/nej/ingen]. Behov [hitta egna nycklar/väska/annat eget föremål]. Beslut [behåll/kompatibel kandidat/vänta/avstå]."
+      },
+      {
+        "kind": "h2",
+        "text": "Källor och transparens"
+      },
+      {
+        "kind": "ul",
+        "items": [
+          "[Apple, AirTag 2 teknisk information](https://support.apple.com/sv-se/126203), kontrollerad 26 dec 2026; exakta systemkrav, funktioner, regionalt stöd.",
+          "[Apple, äldre AirTag teknisk information](https://support.apple.com/sv-se/111847), kontrollerad 26 dec 2026; äldre systemkrav.",
+          "[Apple, AirTag och Hitta](https://www.apple.com/se/airtag/), kontrollerad 26 dec 2026; föremål, nätverk och skydd mot oönskad spårning.",
+          "[Samsung Sverige, SmartTag2 svart](https://www.samsung.com/se/mobile-accessories/galaxy-smarttag2-black-ei-t5600bbegeu/), kontrollerad 26 dec 2026; modellkod och Galaxy/Android/UWB-krav.",
+          "[Google, Find Hub](https://support.google.com/accounts/answer/3265955?hl=en-uk), kontrollerad 26 dec 2026; kompatibla produkter och modellberoende funktioner.",
+          "[Kjell, Apple AirTag 2 artikel 88928](https://www.kjell.com/se/produkter/hem-fritid/gps/nyckelfinnare/apple-airtag-2a-gen.-1-pack-p88928), [Kjell, SmartTag2 artikel 24792](https://www.kjell.com/se/produkter/hem-fritid/gps/nyckelfinnare/samsung-smarttag2-svart-p24792), kontrollerade 26 dec 2026 endast produktidentitet; inga aktuella priser eller lagersiffror."
+        ]
+      },
+      {
+        "kind": "p",
+        "text": "Underlaget bygger på tillverkarens krav, inte egna räckviddstester eller kundrecensioner. Inga annonslänkar eller prisuppgifter."
+      }
+    ],
+    "decisions": [
+      [
+        "Du har redan en fungerande nyckelfinnare och är nöjd",
+        "Köp inget",
+        "Kontrollera batteri och att appen fungerar."
+      ],
+      [
+        "iPhone som uppfyller systemkraven för AirTag 2",
+        "AirTag 2 kan vara en kandidat",
+        "Kontrollera aktuell iOS-version och den särskilda funktion du behöver."
+      ],
+      [
+        "Äldre iPhone som inte stöder aktuella krav för AirTag 2",
+        "Vänta eller behåll befintlig tagg",
+        "Kontrollera eventuell uppdatering eller den äldre generationens specifikation."
+      ],
+      [
+        "Kompatibel Galaxy med Android 9 eller senare och Samsung-konto",
+        "Galaxy SmartTag2 kan vara en kandidat",
+        "Kontrollera exakt enhetsmodell och stöd i SmartThings Find."
+      ],
+      [
+        "Annan Android-mobil",
+        "Köp inte SmartTag2 bara för att mobilen har Android",
+        "Sök dokumenterat stöd för aktuell Find Hub-kompatibel nyckelfinnare."
+      ],
+      [
+        "Du vill ha garanterad position i realtid eller spåra någon annan",
+        "Avstå",
+        "Produkterna avser egna borttappade föremål; använd dem inte för personspårning."
+      ],
+      [
+        "Systemversion eller modell är okänd",
+        "Vänta",
+        "Hitta modellkoden i telefonens inställningar."
+      ]
+    ],
+    "related": {
+      "href": "/guider",
+      "title": "Fler köpbeslut"
+    }
+  },
+  {
+    "path": "/guider/ysl-libre-refill",
+    "slug": "ysl-libre-refill",
+    "title": "YSL Libre refill: passar 100 ml i din parfymflaska?",
+    "meta": "Kontrollera om din Libre eller Libre Intense går att fylla på. Jämför rätt doft, märkning och storlek innan du köper en 100 ml-refill.",
+    "h1": "YSL Libre refill: passar den till flaskan du redan har?",
+    "lead": "Köp inte en 100 ml-refill enbart för att din flaska heter Libre. Kontrollera vilken doft du äger och om just flaskan är märkt för påfyllning. Den ursprungliga Libre Eau de Parfum och Libre Eau de Parfum Intense har separata refiller.",
+    "blocks": [
+      {
+        "kind": "h2",
+        "text": "Kontrollera flaskan innan du handlar"
+      },
+      {
+        "kind": "ol",
+        "items": [
+          "Läs hela doftnamnet, inte bara Libre.",
+          "Kontrollera om ytterkartongen anger att flaskan går att fylla på, till exempel \"refillable\". Om kartongen saknas och du är osäker, kontrollera din exakta modell med tillverkaren innan du köper.",
+          "Läs volymen på den befintliga flaskan. Välj rätt refillvariant i butiken; låt inte produktbilderna avgöra."
+        ]
+      },
+      {
+        "kind": "table",
+        "headers": [
+          "Det du äger eller behöver",
+          "Vårt köpbesked",
+          "Gör så här först"
+        ],
+        "rows": [
+          [
+            "Libre Eau de Parfum (original), 30, 50 eller 90 ml, märkt refillable",
+            "Möjlig match: Libre Eau de Parfum Refill 100 ml.",
+            "Bekräfta exakt namn och märkning."
+          ],
+          [
+            "Libre Eau de Parfum Intense, 10, 30, 50 eller 90 ml, märkt refillable",
+            "Möjlig match: Libre Eau de Parfum Intense Refill 100 ml.",
+            "Tillverkaren anger dessa volymer. Kontrollera att din verkliga förpackning har rätt märkning."
+          ],
+          [
+            "Libre Le Parfum, Flowers & Flames eller annan Libre-variant",
+            "Avstå från refillerna i denna guide.",
+            "Kontrollera den specifika doftens eget påfyllningssystem."
+          ],
+          [
+            "Äldre flaska, okänd volym eller oklar märkning",
+            "Vänta med refill.",
+            "Kontrollera förpackningen eller fråga tillverkaren; försök inte tvinga upp spraymekanismen."
+          ],
+          [
+            "Du har parfym kvar, eller vill prova en annan doft",
+            "Köp inte en refill nu.",
+            "Använd det du redan har eller doftprova först."
+          ]
+        ]
+      },
+      {
+        "kind": "h2",
+        "text": "Är refill billigare än ny flaska?"
+      },
+      {
+        "kind": "p",
+        "text": "Det beror på ditt faktiska pris och hur mycket du verkligen behöver. En refill innehåller 100 ml; det är inte samma sak som en ny 100 ml-sprayflaska. Du behöver en kompatibel flaska och ska följa tillverkarens påfyllningsinstruktioner. För originaldoften anger YSL att sprayflaskan ska vara tom före påfyllning."
+      },
+      {
+        "kind": "p",
+        "text": "Jämför priset inklusive frakt delat med antalet milliliter: refillpris / 100; pris för ny flaska / dess volym. Två 50 ml-flaskor ger samma nominella totalvolym som en refill på 100 ml. Men om du har en fungerande flaska och bara behöver 30 ml just nu kan ett större köp fortfarande binda mer pengar än du vill lägga ut."
+      },
+      {
+        "kind": "h2",
+        "text": "Två produkter att känna igen"
+      },
+      {
+        "kind": "ul",
+        "items": [
+          "YSL Libre Eau de Parfum, Refill 100 ml: svensk produktreferens EAN 3614273941136. För originaldoften.",
+          "YSL Libre Eau de Parfum Intense, Refill 100 ml: svensk produktreferens EAN 3614274479720. För Intense."
+        ]
+      },
+      {
+        "kind": "p",
+        "text": "Kontrollera hela beteckningen och EAN på den produkt du faktiskt överväger. EAN identifierar den listade refillprodukten, inte att din egen flaska fungerar."
+      },
+      {
+        "kind": "p",
+        "text": "**Mitt råd:** Om du har en verifierat påfyllningsbar flaska, vill ha samma doft och kommer att använda volymen, jämför refill och ny flaska. Annars väntar du."
+      },
+      {
+        "kind": "h2",
+        "text": "Källor och transparens"
+      },
+      {
+        "kind": "ul",
+        "items": [
+          "YSL Beauty, [Libre Eau de Parfum Refill](https://www.yslbeauty.fr/meilleures-ventes/recharges/libre-eau-de-parfum-recharge/3614273941136.html?geo=false): tillverkarens exakta refillidentitet och instruktioner. Svensk variantidentitet nedan.",
+          "KICKS, [Libre original 100 ml-refill](https://www.kicks.se/yves-saint-laurent-libre-edp-100-ml-refill): exakt refill, EAN och kompatibla märkta 30/50/90 ml-flaskor, enligt produktinformationen.",
+          "YSL Beauty, [Libre Eau de Parfum Intense Refill](https://www.yslbeauty.com/int/fragrance/feminine-fragrance/ysl-libre-eau-de-parfum-intense-refillable/3614274479720.html): tillverkaren anger Intense-refill 100 ml och märkta 10/30/50/90 ml-flaskor.",
+          "KICKS, [Libre Intense 100 ml-refill](https://www.kicks.se/yves-saint-laurent-libre-iintense-edp-100-ml): svensk variantidentitet och EAN."
+        ]
+      },
+      {
+        "kind": "p",
+        "text": "Granskat 26 december 2026. Vi har inte själva provat flaskmekanismer eller mätt dofter. Vi har inte verifierat aktuellt kassapris, lager, frakt eller ett erbjudande. Länkarna ovan är källreferenser, inte annonslänkar. Ingen aktiv köplänk finns i guiden."
+      }
+    ],
+    "decisions": [
+      [
+        "Libre Eau de Parfum (original), 30, 50 eller 90 ml, märkt refillable",
+        "Möjlig match: Libre Eau de Parfum Refill 100 ml.",
+        "Bekräfta exakt namn och märkning."
+      ],
+      [
+        "Libre Eau de Parfum Intense, 10, 30, 50 eller 90 ml, märkt refillable",
+        "Möjlig match: Libre Eau de Parfum Intense Refill 100 ml.",
+        "Tillverkaren anger dessa volymer. Kontrollera att din verkliga förpackning har rätt märkning."
+      ],
+      [
+        "Libre Le Parfum, Flowers & Flames eller annan Libre-variant",
+        "Avstå från refillerna i denna guide.",
+        "Kontrollera den specifika doftens eget påfyllningssystem."
+      ],
+      [
+        "Äldre flaska, okänd volym eller oklar märkning",
+        "Vänta med refill.",
+        "Kontrollera förpackningen eller fråga tillverkaren; försök inte tvinga upp spraymekanismen."
+      ],
+      [
+        "Du har parfym kvar, eller vill prova en annan doft",
+        "Köp inte en refill nu.",
+        "Använd det du redan har eller doftprova först."
+      ]
+    ],
+    "related": {
+      "href": "/skonhet",
+      "title": "Fler köpbeslut inom skönhet"
+    }
+  },
+  {
+    "path": "/guider/maria-nila-colour-refresh-fargval",
+    "slug": "maria-nila-colour-refresh-fargval",
+    "title": "Maria Nila Colour Refresh: Cacao eller Cool Cream?",
+    "meta": "Välj färginpackning efter ditt hårs utgångsläge. Cacao, Cool Cream eller avstå? Kontrollera färgnivå, mål och planerad blekning innan köp.",
+    "h1": "Maria Nila Colour Refresh: Cacao eller Cool Cream?",
+    "lead": "Maria Nila beskriver Cacao för mellanbrunt till mörkt hår (färgnivå 2–6) och Cool Cream för blont hår (7–10). De är avsedda att förändra eller fräscha upp en färgton med tillfälliga pigment, inte att bleka håret eller täcka grått hår. Om du vill byta från blont till brunt, eller inte känner ditt utgångsläge, vänta.",
+    "blocks": [
+      {
+        "kind": "h2",
+        "text": "Välj efter håret du har, inte färgen på burken"
+      },
+      {
+        "kind": "p",
+        "text": "Båda färginpackningarna kan se annorlunda ut i verkligheten än på en produktbild: tillverkaren anger att resultatet påverkas av ursprungsfärgen och hårets kvalitet. Utgå från frisörens bedömning om du inte vet ditt hårs nivå. Nivånumret på ditt hår är inte detsamma som nyansnumret på förpackningen."
+      },
+      {
+        "kind": "table",
+        "headers": [
+          "Din situation",
+          "Köpbesked",
+          "Nästa steg"
+        ],
+        "rows": [
+          [
+            "Redan färgat mellanbrunt till mörkt hår, nivå 2–6; du vill fräscha upp brun ton",
+            "Cacao 100 ml kan vara ett alternativ.",
+            "Bekräfta nivån och testa på en liten slinga enligt tillverkaren."
+          ],
+          [
+            "Redan färgat/slingat blont hår, nivå 7–10; du vill fräscha upp en kall/beige blond ton",
+            "Cool Cream 100 ml kan vara ett alternativ.",
+            "Kontrollera dess målton, testa en slinga och bedöm resultatet."
+          ],
+          [
+            "Ljust hår men du vill bli brunett",
+            "Avstå från Cacao som färgbyte.",
+            "Tillverkaren avråder från mörkare Colour Refresh-toner på ljust hår på grund av risk för missfärgning. Ta hjälp av frisör."
+          ],
+          [
+            "Du vill ljusa upp håret eller täcka grått",
+            "Avstå från båda för det målet.",
+            "Produkterna är inte avsedda för blekning eller gråhårstäckning."
+          ],
+          [
+            "Obehandlat hår, okänd färgnivå eller mycket olika nyanser i längderna",
+            "Vänta.",
+            "Tillverkaren avråder normalt från Colour Refresh på obehandlat hår; låt frisör bedöma utgångsläget om det är oklart."
+          ],
+          [
+            "Du planerar blekning, eller vill bara ha hårvård utan färg",
+            "Avstå nu.",
+            "Vid planerad blekning: informera frisören om tidigare pigment. Vid behov av vanlig hårmask: använd en pigmentfri inpackning som redan passar din rutin."
+          ]
+        ]
+      },
+      {
+        "kind": "h2",
+        "text": "Känn igen de två produkterna"
+      },
+      {
+        "kind": "ul",
+        "items": [
+          "Maria Nila Color Refresh Cacao Travel, 100 ml (listad som nyans 6.5 hos svensk återförsäljare). Tillverkaren anger mellanbrunt till mörkt hår.",
+          "Maria Nila Color Refresh Cool Cream Travel, 100 ml (listad som nyans 8.1 hos svensk återförsäljare). Tillverkaren anger blont hår och kall/beige riktning."
+        ]
+      },
+      {
+        "kind": "p",
+        "text": "Cacao och Cacao Intense har olika produktnamn. De är inte samma val. Samma färgnivå garanterar inte att slutresultatet motsvarar en produktbild."
+      },
+      {
+        "kind": "h2",
+        "text": "Testa först, färga inte hela håret på chans"
+      },
+      {
+        "kind": "p",
+        "text": "Följ instruktionerna på din aktuella förpackning. Tillverkaren rekommenderar handskar, ett litet slingtest före applicering, och en verkningstid på ungefär 3–10 minuter enligt produktinformationen. Tillverkaren varnar för hudirritation och rekommenderar alltid ett test på en mindre yta första gången. Följ säkerhetsanvisningarna; ett slingtest bedömer färgresultatet och ersätter inte säkerhetsanvisningarna. Använd inte produkterna på ögonfransar eller ögonbryn. Avstå vid planerad blekning, eftersom pigment kan finnas kvar. Den som bara vill ha en vanlig inpackning behöver inte köpa en produkt med färgpigment."
+      },
+      {
+        "kind": "p",
+        "text": "Maria Nila anger 4–10 hårtvättar för båda varianterna men betonar att det påverkas av utgångsfärg och hårkvalitet. Det är ingen garanti för att pigment helt försvinner efter ett visst antal tvättar."
+      },
+      {
+        "kind": "p",
+        "text": "**Mitt råd:** Om du vet vilken färgnivå och ton du redan har och vill bevara en liknande ton, välj en av de två nyanserna först efter kontroll av tillverkarens anvisningar. Om du inte kan bedöma din färgnivå eller vill göra en större färgförändring, köp inte på chans."
+      },
+      {
+        "kind": "h2",
+        "text": "Källor och transparens"
+      },
+      {
+        "kind": "ul",
+        "items": [
+          "Maria Nila, [Cacao 100 ml](https://marianila.se/products/color-refresh-cacao-100-ml): tillämplig färgnivå, bruna toner, produktens instruktioner och begränsningar.",
+          "Maria Nila, [Cool Cream 100 ml](https://marianila.se/products/color-refresh-cool-cream-100-ml): tillämplig färgnivå, kall/beige riktning och produktens instruktioner.",
+          "Maria Nila, [Colour Refresh](https://marianila.se/collections/colour-refresh): tillverkarens kategoriförklaring och pigmentbegränsning.",
+          "Lyko, [Cacao 6.5, 100 ml](https://lyko.com/sv/maria-nila/maria-nila-color-refresh-6.5-cacao-100ml) och [Cool Cream 8.1, 100 ml](https://lyko.com/sv/maria-nila/maria-nila-color-refresh-8.1-cool-cream-100-ml): svenska variantnamn; inte referenser för bedömning av effekt."
+        ]
+      },
+      {
+        "kind": "p",
+        "text": "Granskat 26 december 2026. Underlaget är produktspecifikationer och tillverkarens anvisningar, inte vårt eget färgtest, klinisk bedömning eller en garanti för resultat. Vi har inte verifierat aktuellt kassapris, lager eller frakt. Källreferenserna är inte annonslänkar; guiden har ingen aktiv köplänk."
+      }
+    ],
+    "decisions": [
+      [
+        "Redan färgat mellanbrunt till mörkt hår, nivå 2–6; du vill fräscha upp brun ton",
+        "Cacao 100 ml kan vara ett alternativ.",
+        "Bekräfta nivån och testa på en liten slinga enligt tillverkaren."
+      ],
+      [
+        "Redan färgat/slingat blont hår, nivå 7–10; du vill fräscha upp en kall/beige blond ton",
+        "Cool Cream 100 ml kan vara ett alternativ.",
+        "Kontrollera dess målton, testa en slinga och bedöm resultatet."
+      ],
+      [
+        "Ljust hår men du vill bli brunett",
+        "Avstå från Cacao som färgbyte.",
+        "Tillverkaren avråder från mörkare Colour Refresh-toner på ljust hår på grund av risk för missfärgning. Ta hjälp av frisör."
+      ],
+      [
+        "Du vill ljusa upp håret eller täcka grått",
+        "Avstå från båda för det målet.",
+        "Produkterna är inte avsedda för blekning eller gråhårstäckning."
+      ],
+      [
+        "Obehandlat hår, okänd färgnivå eller mycket olika nyanser i längderna",
+        "Vänta.",
+        "Tillverkaren avråder normalt från Colour Refresh på obehandlat hår; låt frisör bedöma utgångsläget om det är oklart."
+      ],
+      [
+        "Du planerar blekning, eller vill bara ha hårvård utan färg",
+        "Avstå nu.",
+        "Vid planerad blekning: informera frisören om tidigare pigment. Vid behov av vanlig hårmask: använd en pigmentfri inpackning som redan passar din rutin."
+      ]
+    ],
+    "related": {
+      "href": "/skonhet/harinpackning",
+      "title": "Hårinpackning utan att välja färg"
+    }
   }
 ]
