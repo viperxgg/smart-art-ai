@@ -3,6 +3,7 @@ import { deal, dealsMode, publicPhotoAllowed } from "@/lib/deals/release";
 import { DealPriceBlock } from "./DealPriceBlock";
 import { DealSaveButton } from "./DealSave";
 import styles from "./deals.module.css";
+import { AdditionalDealCards } from "./AdditionalDeal";
 
 export function DealsShowcase({home=false}:{home?:boolean}) {
   const mode=dealsMode();
@@ -22,6 +23,7 @@ export function DealsShowcase({home=false}:{home?:boolean}) {
       <details className={styles.details}><summary>Vad har vi kontrollerat?</summary><p>{deal.caveat} Inga egna prestandatester.</p><p><a href={deal.source} rel="noopener noreferrer">Källa: Kjells produktsida</a>. Kontrollera alltid aktuellt pris, lager och totalpris inklusive frakt hos butiken.</p>{preview&&<p>Historisk kontroll 26 dec 2026 kl. 22.32. Referens: butikens föregående 30 dagar, inte ett garanterat marknadsminimum.</p>}</details>
       </div>
     </article>
+    {!home&&<AdditionalDealCards/>}
     <div className={styles.bottom}><div><h3>Fler fynd? Vi kontrollerar dem först.</h3><p>Nya erbjudanden visas först när vi kan styrka priset.</p></div>{home?<Link href="/erbjudanden">Alla granskade erbjudanden →</Link>:<Link href="/sok">Sök produkter →</Link>}</div>
   </div></section>;
 }

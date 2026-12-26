@@ -17,7 +17,7 @@ import { fileURLToPath } from "node:url";
 const ROOT = join(fileURLToPath(new URL(".", import.meta.url)), "..");
 const APP = join(ROOT, "app");
 const FALLBACK_DATE = "2026-06-28";
-const RELEASE_ONLY_ROUTES = new Set(["/guider/usb-c-till-hdmi","/guider/k18-storleksval","/guider/gamingheadset","/guider/mesh-wifi-hemma","/guider/ps5-ssd-kompatibilitet","/guider/bluetooth-horlurar-till-tv","/guider/minneskort-nintendo-switch-2","/guider/nyckelfinnare-iphone-android","/guider/ysl-libre-refill","/guider/maria-nila-colour-refresh-fargval","/mina-val","/bevaka-pris","/fyndjakten","/erbjudanden"]);
+const RELEASE_ONLY_ROUTES = new Set(["/guider/usb-c-till-hdmi","/guider/k18-storleksval","/guider/gamingheadset","/guider/mesh-wifi-hemma","/guider/ps5-ssd-kompatibilitet","/guider/bluetooth-horlurar-till-tv","/guider/minneskort-nintendo-switch-2","/guider/nyckelfinnare-iphone-android","/guider/ysl-libre-refill","/guider/maria-nila-colour-refresh-fargval","/mina-val","/bevaka-pris","/fyndjakten","/erbjudanden","/guider/sudio-e4-pro","/guider/cmf-watch-pro-2"]);
 const HELD_ROUTES = new Set(JSON.parse(readFileSync(join(ROOT, "lib", "partner-comparison-data.json"), "utf8"))
   .filter(page => page.held || page.publicationStatus === "held_no_demand_signal")
   .map(page => page.path));

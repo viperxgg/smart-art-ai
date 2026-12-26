@@ -19,7 +19,7 @@ const contentSecurityPolicy = [
   "object-src 'none'",
   "frame-ancestors 'self'",
   "form-action 'self'",
-  "img-src 'self' data: blob:",
+  "img-src 'self' data: blob:"+(process.env.ELINS_DEALS_V013==="1"?" https://www.kjell.com/cdn-cgi/image/":""),
   "media-src 'self'",
   "font-src 'self' data:",
   "style-src 'self' 'unsafe-inline'",
